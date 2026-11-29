@@ -5,6 +5,8 @@ Dashboard ini menyajikan hasil penelitian MBKM **"Prediksi Kebutuhan Energi List
 Samuel Tjen (00000083345) · Sistem Informasi, Universitas Multimedia Nusantara · 2026
 Pembimbing: Ahmad Faza, S.Kom., M.T.I. · Bagian dari paket kerja WP5 penelitian *microgrid* panel surya wilayah 3T
 
+**Buka dashboard: https://energi-3t-wp5.streamlit.app**
+
 ![Peta provinsi](docs/screenshots/peta_provinsi.png)
 
 ## Halaman
