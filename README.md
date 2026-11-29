@@ -1,35 +1,28 @@
-# Dashboard Prediksi Kebutuhan Energi Listrik Wilayah 3T Indonesia
+# Peta Kebutuhan Energi Listrik 2026 – Wilayah 3T Indonesia
 
-Dashboard ini adalah tahap **Deployment** (CRISP-DM) dari penelitian MBKM:
+Dashboard ini menyajikan hasil penelitian MBKM **"Prediksi Kebutuhan Energi Listrik Wilayah 3T Indonesia Menggunakan Ridge Regression, Random Forest, dan XGBoost dengan Explainable AI (SHAP)"** dalam bentuk peta. Untuk setiap provinsi (dan kabupaten di NTT) pengguna dapat melihat prediksi kebutuhan energi tahun 2026 beserta rekomendasi kapasitas pembangkit, baterai, dan PLTS.
 
-> **Prediksi Kebutuhan Energi Listrik Wilayah 3T Indonesia Menggunakan Ridge Regression, Random Forest, dan XGBoost dengan Explainable AI (SHAP)**
-> Samuel Tjen (00000083345) · Sistem Informasi, Universitas Multimedia Nusantara · 2026
-> Pembimbing: Ahmad Faza, S.Kom., M.T.I. · Bagian dari paket kerja WP5 penelitian *microgrid* panel surya wilayah 3T
+Samuel Tjen (00000083345) · Sistem Informasi, Universitas Multimedia Nusantara · 2026
+Pembimbing: Ahmad Faza, S.Kom., M.T.I. · Bagian dari paket kerja WP5 penelitian *microgrid* panel surya wilayah 3T
 
-![Ringkasan](docs/screenshots/ringkasan.png)
+![Peta provinsi](docs/screenshots/peta_provinsi.png)
 
-## Isi dashboard
+## Halaman
 
 | Halaman | Isi |
 | --- | --- |
-| Ringkasan | Akurasi terbaik, kebutuhan energi dan kapasitas 3T 2026, alur CRISP-DM |
-| Eksplorasi Data | Tren indikator per provinsi, rasio elektrifikasi, sebaran pertumbuhan, korelasi fitur |
-| Evaluasi Model | MAPE/MAE/RMSE default vs Grid Search, MAPE per tahun, aktual vs prediksi per provinsi, uji signifikansi, uji PDRB & cuaca |
-| Explainable AI (SHAP) | Kepentingan fitur tiga model, sebaran SHAP, penjelasan satu prediksi |
-| Prediksi 2026 & Kapasitas | Prediksi GWh 2026, beban puncak, kapasitas dengan cadangan yang bisa diatur, penghematan dengan baterai |
-| Kabupaten NTT | Prediksi 2026 per kelompok kabupaten NTT dan kapasitas *microgrid* |
-| Simulator Prediksi | Ubah nilai fitur dan lihat prediksi 2026 dari ketiga model secara langsung |
+| Peta provinsi | Peta 32 wilayah provinsi (warna bisa diganti: prediksi energi, pertumbuhan, kapasitas, penghematan baterai, rasio elektrifikasi, radiasi matahari). Klik provinsi untuk melihat prediksi 2026, beban puncak, rekomendasi pembangkit, baterai, PLTS, dan elektrifikasi, serta tren 2014–2026. |
+| Kabupaten NTT | Peta kabupaten di Nusa Tenggara Timur dengan prediksi energi dan kapasitas per kabupaten, ditandai wilayah yang memuat kabupaten tertinggal. |
+| Simulasi skenario | Ubah rasio elektrifikasi, pertumbuhan pelanggan, cadangan, faktor beban, dan target porsi PLTS; prediksi dihitung ulang langsung oleh tiga model. |
+| Tentang data dan model | Akurasi model, faktor yang paling berpengaruh, sumber data, cara menghitung, dan keterbatasan. |
+
+![Rekomendasi](docs/screenshots/rekomendasi_provinsi.png)
 
 ## Hasil utama
 
-| Model | MAPE 32 provinsi | MAPE provinsi 3T |
-| --- | --- | --- |
-| Naive (pembanding) | 3,88% | 2,37% |
-| Ridge Regression | 3,09% | **1,96%** |
-| Random Forest | 3,09% | 2,23% |
-| XGBoost | **3,03%** | 2,27% |
-
-Ketiga model lebih akurat dari Naive dan setara secara statistik (Friedman p = 0,031; tidak ada pasangan yang berbeda signifikan setelah koreksi Bonferroni). Kebutuhan energi empat provinsi 3T tahun 2026 diprediksi **4.795 GWh (+6,8%)** dengan kapasitas pembangkit **1.298 MW** (cadangan 30%).
+- Kebutuhan energi empat provinsi 3T (Maluku, NTT, Papua, Papua Barat) tahun 2026 diprediksi **4.795 GWh (+6,8%)**, dengan kapasitas pembangkit **1.298 MW** (cadangan 30%).
+- Dengan baterai, kapasitas pembangkit di provinsi 3T dapat dihemat **30–43%**.
+- Akurasi uji 2021–2025 (MAPE): XGBoost 3,03% untuk semua provinsi; Ridge Regression 1,96% untuk provinsi 3T. Ketiga model setara secara statistik, sehingga prediksi memakai rata-ratanya.
 
 ## Menjalankan secara lokal
 
@@ -40,34 +33,27 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Dashboard terbuka di `http://localhost:8501`.
-
 ## Struktur repositori
 
 ```
-app.py                       # dashboard Streamlit
-src/model.py                 # persiapan fitur, model final, rumus beban puncak
-data/dataset_WP5_model.csv   # dataset 32 provinsi x 2014–2025
-data/hasil/                  # hasil notebook: prediksi rolling-origin, SHAP, uji statistik,
-                             # prediksi 2026, kapasitas & baterai, kabupaten NTT
-notebooks/WP5_Modelling_Lengkap.ipynb   # notebook pemodelan lengkap
-docs/screenshots/            # tangkapan layar dashboard
+app.py                      # aplikasi Streamlit
+src/model.py                # rekayasa fitur dan model final (sama dengan notebook)
+src/rekomendasi.py          # aturan rekomendasi pembangkit, baterai, PLTS
+data/dataset_WP5_model.csv  # dataset 32 provinsi x 2014–2025
+data/hasil/                 # hasil notebook: prediksi, kapasitas & baterai, kabupaten NTT, SHAP, uji statistik
+data/peta/                  # batas wilayah provinsi dan kabupaten NTT (GeoJSON, disederhanakan)
+notebooks/                  # notebook pemodelan lengkap WP5
 ```
 
-Model di halaman Simulator dilatih ulang saat aplikasi dibuka, memakai hyperparameter terbaik hasil Grid Search (Ridge α = 100; Random Forest 500 pohon, kedalaman 3; XGBoost 200 pohon, kedalaman 2, *learning rate* 0,01). Hasilnya sama dengan prediksi di notebook.
+## Cara menghitung
 
-## Metode singkat
+- Prediksi 2026 = rata-rata pertumbuhan dari Ridge Regression, Random Forest, dan XGBoost (hyperparameter hasil Grid Search) × energi 2025.
+- Beban puncak (MW) = GWh × 1000 / (faktor beban × 8760). Kapasitas disarankan = beban puncak + cadangan 30%.
+- Baterai: pembangkit mengikuti beban rata-rata harian tertinggi, baterai menutup selisih saat puncak (efisiensi 90%), dari pola beban harian sintetis.
+- PLTS: 1 MWp menghasilkan radiasi (kWh/m²/hari) × 365 × 0,75 MWh per tahun; radiasi dari NASA POWER rata-rata 2016–2025.
 
-- **Data**: Statistik PLN 2014–2025, BPS, NASA POWER, Perpres No. 63 Tahun 2020. Provinsi 3T = provinsi dengan minimal 5 kabupaten tertinggal: Papua, Nusa Tenggara Timur, Papua Barat, Maluku.
-- **Target**: pertumbuhan kWh terjual per tahun; **8 fitur lag-1** (pertumbuhan tahun lalu, pertumbuhan pelanggan, kesenjangan elektrifikasi, porsi rumah tangga, porsi industri, log kWh per pelanggan RT, kVA per pelanggan, penanda 3T).
-- **Validasi**: *rolling-origin* dengan tahun uji 2021–2025; Grid Search bersarang dengan GroupKFold per provinsi.
-- **Evaluasi**: MAPE (utama), MAE, RMSE; uji Wilcoxon dan Friedman dengan koreksi Bonferroni; SHAP.
-- **Kapasitas**: beban puncak (MW) = GWh × 1000 / (faktor beban × 8760); kapasitas = beban puncak × 1,3.
+## Sumber data dan keterbatasan
 
-## Keterbatasan
+Statistik PLN 2014–2025, BPS, NASA POWER, Perpres No. 63 Tahun 2020. Batas wilayah dari GeoJSON provinsi Indonesia (ans-4175/peta-indonesia-geojson) dan GADM melalui rifani/geojson-political-indonesia.
 
-Data tahunan (sekitar 10 titik per provinsi); perubahan basis data PLN; pola beban harian sintetis sehingga ukuran baterai merupakan perkiraan awal; data listrik per kabupaten hanya tersedia untuk NTT.
-
-| Evaluasi model | Simulator |
-| --- | --- |
-| ![Evaluasi](docs/screenshots/evaluasi.png) | ![Simulator](docs/screenshots/simulator.png) |
+Data tahunan hanya sekitar 10 titik per provinsi, pola beban harian bersifat sintetis, dan data kabupaten hanya tersedia untuk NTT. Angka baterai dan PLTS adalah perkiraan awal untuk perencanaan.
