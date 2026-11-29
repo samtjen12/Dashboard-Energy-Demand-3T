@@ -71,19 +71,20 @@ def rapikan(fig, h=420):
     return fig
 
 
-def peta(geo, data, lokasi, nilai, label, sorot=None, h=470, fmt=',.0f', log=False, pilih=None):
+def peta(geo, data, lokasi, nilai, label, sorot=None, h=470, fmt=',.0f', log=False, pilih=None, fokus=None):
     """Peta choropleth digambar sebagai poligon biasa (tanpa peta dasar online)."""
     from plotly.colors import sample_colorscale
-    val = data.set_index(lokasi)[nilai]
+    semua = data.set_index(lokasi)[nilai]
+    val = semua if fokus is None else semua[semua.index.isin(fokus)]
     tr = np.log10 if log else (lambda v: v)
     lo, hi = float(tr(val.min())), float(tr(val.max()))
     norm = lambda v: 0.12 + 0.88 * (v - lo) / (hi - lo if hi > lo else 1)
     sorot = set(sorot or [])
-    fig, cx, cy, nama = go.Figure(), [], [], []
+    fig, cx, cy, nama, bx, by = go.Figure(), [], [], [], [], []
     feats = sorted(geo['features'], key=lambda f: (f['id'] == pilih, f['id'] in sorot))   # garis merah digambar terakhir
     for f in feats:
         k = f['id']
-        if k not in val.index:
+        if k not in semua.index:
             continue
         polys = f['geometry']['coordinates'] if f['geometry']['type'] == 'MultiPolygon' else [f['geometry']['coordinates']]
         xs, ys, luas = [], [], []
@@ -92,6 +93,11 @@ def peta(geo, data, lokasi, nilai, label, sorot=None, h=470, fmt=',.0f', log=Fal
             xs += [c[0] for c in ring] + [None]
             ys += [c[1] for c in ring] + [None]
             luas.append((len(ring), np.mean([c[0] for c in ring]), np.mean([c[1] for c in ring])))
+        if k not in val.index:   # di luar fokus: abu-abu sebagai konteks
+            fig.add_scatter(x=xs, y=ys, mode='lines', fill='toself', hoverinfo='skip', fillcolor='#ECEFF2',
+                            showlegend=False, line=dict(color='white', width=0.7))
+            continue
+        bx += [v for v in xs if v is not None]; by += [v for v in ys if v is not None]
         teks = f'<b>{k}</b><br>{label}: {val[k]:{fmt}}'.replace(',', '#').replace('.', ',').replace('#', '.')
         fig.add_scatter(x=xs, y=ys, mode='lines', fill='toself', hoveron='fills', text=teks, hoverinfo='text',
                         fillcolor=sample_colorscale('Blues', [norm(tr(val[k]))])[0], showlegend=False,
@@ -108,6 +114,9 @@ def peta(geo, data, lokasi, nilai, label, sorot=None, h=470, fmt=',.0f', log=Fal
                     hovertemplate='<b>%{customdata}</b><br>klik untuk melihat rincian<extra></extra>')
     fig.update_xaxes(visible=False, fixedrange=True)
     fig.update_yaxes(visible=False, fixedrange=True, scaleanchor='x', scaleratio=1)
+    if fokus is not None and bx:
+        fig.update_xaxes(range=[min(bx) - 1.5, max(bx) + 1.5])
+        fig.update_yaxes(range=[min(by) - 1, max(by) + 1])
     fig.update_layout(height=h, margin=dict(l=0, r=0, t=0, b=0), plot_bgcolor='rgba(0,0,0,0)',
                       paper_bgcolor='rgba(0,0,0,0)', dragmode=False, hoverlabel=dict(bgcolor='white'))
     return fig
@@ -130,28 +139,62 @@ def pilih_dari_peta(key_peta, key_box):
 
 # ================================================================== halaman 1
 def halaman_provinsi():
-    st.title('Kebutuhan Energi Listrik 2026 per Provinsi')
-    st.markdown('<p class="ket">Prediksi kebutuhan energi tahun 2026 dan rekomendasi kapasitas pembangkit, baterai, '
-                'dan PLTS untuk 32 wilayah provinsi. Pilih provinsi di peta atau di daftar untuk melihat rinciannya.</p>',
-                unsafe_allow_html=True)
+    TIGA = prof[prof.is_3T == 1].provinsi.tolist()
+    if 'prov' not in st.session_state:
+        st.session_state.prov = 'Nusa Tenggara Timur'
+    if 'cakupan' not in st.session_state:
+        st.session_state.cakupan = 'Fokus 3T'
+    if st.session_state.cakupan == 'Fokus 3T' and st.session_state.prov not in TIGA:
+        st.session_state.prov = 'Nusa Tenggara Timur'
+    fokus3t = st.session_state.cakupan == 'Fokus 3T'
+
+    st.title('Kebutuhan Energi Listrik 2026 di Wilayah 3T' if fokus3t else 'Kebutuhan Energi Listrik 2026 per Provinsi')
+    st.markdown('<p class="ket">' + ('Prediksi kebutuhan energi tahun 2026 dan rekomendasi kapasitas pembangkit, baterai, dan PLTS '
+                'untuk empat provinsi 3T: Papua, Nusa Tenggara Timur, Papua Barat, dan Maluku. ' if fokus3t else
+                'Prediksi kebutuhan energi tahun 2026 dan rekomendasi kapasitas pembangkit, baterai, dan PLTS untuk 32 wilayah provinsi. ')
+                + 'Pilih provinsi di peta atau di daftar untuk melihat rinciannya.</p>', unsafe_allow_html=True)
 
     IND = {'Prediksi energi 2026 (GWh)': ('GWh_2026', ',.0f'), 'Pertumbuhan 2026 (%)': ('tumbuh_pct', '.1f'),
            'Kapasitas pembangkit disarankan (MW)': ('kapasitas_MW', ',.0f'),
            'Penghematan kapasitas dengan baterai (%)': ('hemat_baterai_pct', '.1f'),
            'Rasio elektrifikasi 2025 (%)': ('rasio_elektrifikasi', '.1f'),
            'Radiasi matahari (kWh/m²/hari)': ('radiasi', '.2f')}
-    c1, c2, c3 = st.columns([2.2, 2.2, 1.2])
+    c0, c1, c2 = st.columns([1.5, 2.2, 2.2])
+    if hasattr(st, 'segmented_control'):
+        c0.segmented_control('Wilayah', ['Fokus 3T', 'Semua provinsi'], key='cakupan', required=True)
+    else:
+        c0.radio('Wilayah', ['Fokus 3T', 'Semua provinsi'], key='cakupan', horizontal=True)
     ind = c1.selectbox('Warna peta', list(IND))
-    if 'prov' not in st.session_state:
-        st.session_state.prov = 'Nusa Tenggara Timur'
-    c2.selectbox('Provinsi', sorted(prof.provinsi), key='prov')
-    tandai = c3.toggle('Garis merah = 3T', value=True)
+    pilihan = sorted(TIGA) if fokus3t else sorted(prof.provinsi)
+    c2.selectbox('Provinsi', pilihan, key='prov')
     kol, f = IND[ind]
-    sorot = prof[prof.is_3T == 1].provinsi.tolist() if tandai else None
-    fig = peta(GEO_P, prof, 'provinsi', kol, ind.split(' (')[0], sorot, fmt=f,
-               log=kol in ('GWh_2026', 'kapasitas_MW'), pilih=st.session_state.prov)
+    fig = peta(GEO_P, prof, 'provinsi', kol, ind.split(' (')[0], None if fokus3t else TIGA, fmt=f,
+               log=(kol in ('GWh_2026', 'kapasitas_MW')) and not fokus3t, pilih=st.session_state.prov,
+               fokus=TIGA if fokus3t else None, h=420 if fokus3t else 470)
     st.plotly_chart(fig, width='stretch', config={'displayModeBar': False}, on_select=pilih_dari_peta('peta_prov', 'prov'),
                     selection_mode='points', key='peta_prov')
+    st.markdown('<p class="ket">' + ('Wilayah abu-abu adalah provinsi non-3T. ' if fokus3t else 'Garis merah: provinsi 3T. ')
+                + 'Garis hitam: provinsi yang sedang dipilih.</p>', unsafe_allow_html=True)
+
+    if fokus3t:
+        t3 = prof[prof.is_3T == 1]
+        st.subheader('Total empat provinsi 3T')
+        m = st.columns(4)
+        m[0].metric('Prediksi 2026', f'{angka(t3.GWh_2026.sum(), 0)} GWh',
+                    f'+{angka((t3.GWh_2026.sum() / t3.GWh_2025.sum() - 1) * 100)}% dari 2025')
+        m[1].metric('Kapasitas disarankan', f'{angka(t3.kapasitas_MW.sum(), 0)} MW')
+        m[2].metric('Kapasitas dengan baterai', f'{angka(t3.pembangkit_dengan_baterai_MW.sum(), 0)} MW')
+        m[3].metric('PLTS untuk 20% energi', f'{angka(sum(plts_mwp(r.GWh_2026, 0.2, r.radiasi) for r in t3.itertuples()), 0)} MWp')
+        b = t3.sort_values('kapasitas_MW')
+        fig = go.Figure()
+        fig.add_bar(y=b.provinsi, x=b.pembangkit_tanpa_baterai_MW, name='Tanpa baterai', orientation='h', marker_color=ABU,
+                    text=[f'{angka(v, 0)} MW' for v in b.pembangkit_tanpa_baterai_MW], textposition='outside', cliponaxis=False)
+        fig.add_bar(y=b.provinsi, x=b.pembangkit_dengan_baterai_MW, name='Dengan baterai', orientation='h', marker_color=BIRU,
+                    text=[f'{angka(v, 0)} MW' for v in b.pembangkit_dengan_baterai_MW], textposition='outside', cliponaxis=False)
+        fig.update_layout(barmode='group', xaxis_title='Kapasitas pembangkit 2026 (MW)', yaxis_title='')
+        fig.update_xaxes(range=[0, b.pembangkit_tanpa_baterai_MW.max() * 1.15])
+        st.plotly_chart(rapikan(fig, 300), width='stretch', config={'displayModeBar': False})
+        st.divider()
 
     p = st.session_state.prov
     r = PROV.loc[p].copy()
@@ -197,12 +240,12 @@ def halaman_provinsi():
         fig.update_xaxes(range=[0, b.MW.max() * 1.18])
         st.plotly_chart(rapikan(fig, 170), width='stretch', config={'displayModeBar': False})
 
-    st.markdown('#### Semua provinsi')
-    t = prof[['provinsi', 'wilayah', 'GWh_2025', 'GWh_2026', 'tumbuh_pct', 'beban_puncak_MW', 'kapasitas_MW',
+    st.markdown('#### Provinsi 3T' if fokus3t else '#### Semua provinsi')
+    t = (prof[prof.is_3T == 1] if fokus3t else prof)[['provinsi', 'wilayah', 'GWh_2025', 'GWh_2026', 'tumbuh_pct', 'beban_puncak_MW', 'kapasitas_MW',
               'pembangkit_dengan_baterai_MW', 'hemat_baterai_pct', 'rasio_elektrifikasi']].sort_values('GWh_2026', ascending=False)
     t.columns = ['Provinsi', 'Wilayah', 'Energi 2025 (GWh)', 'Prediksi 2026 (GWh)', 'Pertumbuhan (%)', 'Beban puncak (MW)',
                  'Kapasitas disarankan (MW)', 'Kapasitas dengan baterai (MW)', 'Hemat baterai (%)', 'Rasio elektrifikasi (%)']
-    st.dataframe(t, hide_index=True, width='stretch', height=360,
+    st.dataframe(t, hide_index=True, width='stretch', height=210 if fokus3t else 360,
                  column_config={c: st.column_config.NumberColumn(format='%.1f') for c in t.columns[2:]})
     st.download_button('Unduh tabel (CSV)', t.to_csv(index=False).encode('utf-8'), 'kebutuhan_energi_2026.csv', 'text/csv')
 
@@ -270,7 +313,8 @@ def halaman_simulasi():
     dasar = fitur_tahun_depan(df).set_index('provinsi')
     c1, c2 = st.columns([1, 1.25])
     with c1:
-        p = st.selectbox('Provinsi', sorted(dasar.index), index=sorted(dasar.index).index('Nusa Tenggara Timur'), key='sim_prov')
+        urut = sorted(dasar.index, key=lambda k: (dasar.loc[k, 'is_3T'] != 1, k))
+        p = st.selectbox('Provinsi (provinsi 3T di urutan atas)', urut, index=urut.index('Nusa Tenggara Timur'), key='sim_prov')
         r = dasar.loc[p]
         x = r[F].astype(float).to_dict()
         rasio0, cust0 = 100 - r.rasio_gap_l1, r.cust_growth_l1 * 100

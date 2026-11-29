@@ -13,7 +13,7 @@ Pembimbing: Ahmad Faza, S.Kom., M.T.I. · Bagian dari paket kerja WP5 penelitian
 
 | Halaman | Isi |
 | --- | --- |
-| Peta provinsi | Peta 32 wilayah provinsi (warna bisa diganti: prediksi energi, pertumbuhan, kapasitas, penghematan baterai, rasio elektrifikasi, radiasi matahari). Klik provinsi untuk melihat prediksi 2026, beban puncak, rekomendasi pembangkit, baterai, PLTS, dan elektrifikasi, serta tren 2014–2026. |
+| Peta provinsi | Bawaan **Fokus 3T**: peta empat provinsi 3T, total kebutuhan dan kapasitas 3T, serta perbandingan kapasitas dengan dan tanpa baterai. Pilihan **Semua provinsi** menampilkan 32 wilayah provinsi (warna bisa diganti: prediksi energi, pertumbuhan, kapasitas, penghematan baterai, rasio elektrifikasi, radiasi matahari). Klik provinsi untuk melihat prediksi 2026, beban puncak, rekomendasi pembangkit, baterai, PLTS, dan elektrifikasi, serta tren 2014–2026. |
 | Kabupaten NTT | Peta kabupaten di Nusa Tenggara Timur dengan prediksi energi dan kapasitas per kabupaten, ditandai wilayah yang memuat kabupaten tertinggal. |
 | Simulasi skenario | Ubah rasio elektrifikasi, pertumbuhan pelanggan, cadangan, faktor beban, dan target porsi PLTS; prediksi dihitung ulang langsung oleh tiga model. |
 | Tentang data dan model | Akurasi model, faktor yang paling berpengaruh, sumber data, cara menghitung, dan keterbatasan. |
