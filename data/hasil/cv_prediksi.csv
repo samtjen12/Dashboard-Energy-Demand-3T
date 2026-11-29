@@ -1,0 +1,1121 @@
+model,versi,tahun_uji,provinsi,is_3T,aktual_GWh,pred_GWh,aktual_growth,pred_growth
+Naive,Default,2021,Aceh,0,3074.47,3103.31,0.04645,0.0562646
+Naive,Default,2021,Bali,0,4708.02,4288.18,-0.0482811,-0.133152
+Naive,Default,2021,Bengkulu,0,1058.61,1075.02,0.0445194,0.0607129
+Naive,Default,2021,DI Yogyakarta,0,3108.38,2988.92,0.0318479,-0.00780923
+Naive,Default,2021,DKI Jakarta + Banten,0,56540.2,51362.4,0.0386658,-0.0564523
+Naive,Default,2021,Gorontalo,0,638.71,665.428,0.0617385,0.106153
+Naive,Default,2021,Jambi,0,2111.92,2092.39,0.0503929,0.0406778
+Naive,Default,2021,Jawa Barat,0,53318,48235.9,0.0762131,-0.0263684
+Naive,Default,2021,Jawa Tengah,0,26661.2,25435.5,0.0625896,0.0137419
+Naive,Default,2021,Jawa Timur,0,39457.2,38002.2,0.049015,0.0103315
+Naive,Default,2021,Kalimantan Barat,0,2912.98,2866.6,0.0726561,0.0555761
+Naive,Default,2021,Kalimantan Selatan,0,3050.71,3063.95,0.0380095,0.0425128
+Naive,Default,2021,Kalimantan Tengah,0,1597.89,1642.04,0.069753,0.0993111
+Naive,Default,2021,Kalimantan Timur + Utara,0,4301.94,4302.24,0.0431828,0.0432545
+Naive,Default,2021,Kep. Bangka Belitung,0,1369.2,1270.28,0.12459,0.0433445
+Naive,Default,2021,Kepulauan Riau,0,912.84,888.952,0.0284362,0.00152327
+Naive,Default,2021,Lampung,0,5176.94,5247.85,0.0439442,0.0582426
+Naive,Default,2021,Maluku,1,582.88,578.75,0.0633974,0.0558627
+Naive,Default,2021,Maluku Utara,0,637.04,650.539,0.0773003,0.100128
+Naive,Default,2021,Nusa Tenggara Barat,0,2290.19,2369.06,0.0654921,0.102188
+Naive,Default,2021,Nusa Tenggara Timur,1,1160.16,1285.44,0.0235291,0.134057
+Naive,Default,2021,Papua,1,1237.64,1212.4,0.092945,0.070656
+Naive,Default,2021,Papua Barat,1,583.21,587.704,0.0652821,0.0734916
+Naive,Default,2021,Riau,0,6108.32,5309.38,0.229768,0.0689207
+Naive,Default,2021,Sulawesi Barat,0,439.49,472.906,0.0366308,0.115449
+Naive,Default,2021,Sulawesi Selatan,0,6597.87,6009.38,0.103786,0.00533489
+Naive,Default,2021,Sulawesi Tengah,0,1353.85,1409.51,0.0651262,0.108914
+Naive,Default,2021,Sulawesi Tenggara,0,1149.84,1146.09,0.0811644,0.077637
+Naive,Default,2021,Sulawesi Utara,0,1940.26,1947.06,0.041879,0.0455319
+Naive,Default,2021,Sumatera Barat,0,3646.2,3413.54,0.0632553,-0.00458914
+Naive,Default,2021,Sumatera Selatan,0,5593.93,5363.41,0.0537784,0.0103539
+Naive,Default,2021,Sumatera Utara,0,11748.4,11447.5,0.0496344,0.0227516
+Ridge,Default,2021,Aceh,0,3074.47,3101.1,0.04645,0.0555143
+Ridge,Default,2021,Bali,0,4708.02,5538.29,-0.0482811,0.119556
+Ridge,Default,2021,Bengkulu,0,1058.61,1077.83,0.0445194,0.0634794
+Ridge,Default,2021,DI Yogyakarta,0,3108.38,3265.38,0.0318479,0.0839662
+Ridge,Default,2021,DKI Jakarta + Banten,0,56540.2,57549.7,0.0386658,0.0572111
+Ridge,Default,2021,Gorontalo,0,638.71,627.483,0.0617385,0.0430755
+Ridge,Default,2021,Jambi,0,2111.92,2153.53,0.0503929,0.0710874
+Ridge,Default,2021,Jawa Barat,0,53318,52471.4,0.0762131,0.0591234
+Ridge,Default,2021,Jawa Tengah,0,26661.2,26497.4,0.0625896,0.0560626
+Ridge,Default,2021,Jawa Timur,0,39457.2,39395.2,0.049015,0.047367
+Ridge,Default,2021,Kalimantan Barat,0,2912.98,2893.53,0.0726561,0.0654923
+Ridge,Default,2021,Kalimantan Selatan,0,3050.71,3096.18,0.0380095,0.0534803
+Ridge,Default,2021,Kalimantan Tengah,0,1597.89,1555.82,0.069753,0.0415848
+Ridge,Default,2021,Kalimantan Timur + Utara,0,4301.94,4331.82,0.0431828,0.0504278
+Ridge,Default,2021,Kep. Bangka Belitung,0,1369.2,1277.65,0.12459,0.0493982
+Ridge,Default,2021,Kepulauan Riau,0,912.84,946.934,0.0284362,0.0668481
+Ridge,Default,2021,Lampung,0,5176.94,5215.85,0.0439442,0.0517908
+Ridge,Default,2021,Maluku,1,582.88,582.257,0.0633974,0.0622606
+Ridge,Default,2021,Maluku Utara,0,637.04,632.806,0.0773003,0.0701398
+Ridge,Default,2021,Nusa Tenggara Barat,0,2290.19,2287.25,0.0654921,0.0641226
+Ridge,Default,2021,Nusa Tenggara Timur,1,1160.16,1237.56,0.0235291,0.0918096
+Ridge,Default,2021,Papua,1,1237.64,1201.69,0.092945,0.0611948
+Ridge,Default,2021,Papua Barat,1,583.21,574.463,0.0652821,0.0493054
+Ridge,Default,2021,Riau,0,6108.32,5200.95,0.229768,0.0470904
+Ridge,Default,2021,Sulawesi Barat,0,439.49,454.748,0.0366308,0.0726199
+Ridge,Default,2021,Sulawesi Selatan,0,6597.87,6394.29,0.103786,0.069728
+Ridge,Default,2021,Sulawesi Tengah,0,1353.85,1341.13,0.0651262,0.0551158
+Ridge,Default,2021,Sulawesi Tenggara,0,1149.84,1149.73,0.0811644,0.081064
+Ridge,Default,2021,Sulawesi Utara,0,1940.26,1953.32,0.041879,0.048891
+Ridge,Default,2021,Sumatera Barat,0,3646.2,3671.42,0.0632553,0.0706097
+Ridge,Default,2021,Sumatera Selatan,0,5593.93,5665.51,0.0537784,0.0672623
+Ridge,Default,2021,Sumatera Utara,0,11748.4,11733.5,0.0496344,0.0483046
+Ridge,Grid Search,2021,Aceh,0,3074.47,3111.98,0.04645,0.0592178
+Ridge,Grid Search,2021,Bali,0,4708.02,5354.26,-0.0482811,0.0823548
+Ridge,Grid Search,2021,Bengkulu,0,1058.61,1077.6,0.0445194,0.063257
+Ridge,Grid Search,2021,DI Yogyakarta,0,3108.38,3225.67,0.0318479,0.070784
+Ridge,Grid Search,2021,DKI Jakarta + Banten,0,56540.2,56547.2,0.0386658,0.0387948
+Ridge,Grid Search,2021,Gorontalo,0,638.71,633.695,0.0617385,0.0534014
+Ridge,Grid Search,2021,Jambi,0,2111.92,2141.85,0.0503929,0.0652789
+Ridge,Grid Search,2021,Jawa Barat,0,53318,52145.5,0.0762131,0.0525461
+Ridge,Grid Search,2021,Jawa Tengah,0,26661.2,26472,0.0625896,0.0550516
+Ridge,Grid Search,2021,Jawa Timur,0,39457.2,39372.6,0.049015,0.0467659
+Ridge,Grid Search,2021,Kalimantan Barat,0,2912.98,2888.34,0.0726561,0.0635818
+Ridge,Grid Search,2021,Kalimantan Selatan,0,3050.71,3105.5,0.0380095,0.0566534
+Ridge,Grid Search,2021,Kalimantan Tengah,0,1597.89,1571.01,0.069753,0.0517585
+Ridge,Grid Search,2021,Kalimantan Timur + Utara,0,4301.94,4340.98,0.0431828,0.0526487
+Ridge,Grid Search,2021,Kep. Bangka Belitung,0,1369.2,1278.61,0.12459,0.0501874
+Ridge,Grid Search,2021,Kepulauan Riau,0,912.84,940.051,0.0284362,0.0590932
+Ridge,Grid Search,2021,Lampung,0,5176.94,5230.83,0.0439442,0.054812
+Ridge,Grid Search,2021,Maluku,1,582.88,583.922,0.0633974,0.0652989
+Ridge,Grid Search,2021,Maluku Utara,0,637.04,631.345,0.0773003,0.0676701
+Ridge,Grid Search,2021,Nusa Tenggara Barat,0,2290.19,2283.62,0.0654921,0.0624356
+Ridge,Grid Search,2021,Nusa Tenggara Timur,1,1160.16,1227.76,0.0235291,0.0831636
+Ridge,Grid Search,2021,Papua,1,1237.64,1206.7,0.092945,0.0656239
+Ridge,Grid Search,2021,Papua Barat,1,583.21,578.704,0.0652821,0.0570515
+Ridge,Grid Search,2021,Riau,0,6108.32,5224.01,0.229768,0.0517323
+Ridge,Grid Search,2021,Sulawesi Barat,0,439.49,452.55,0.0366308,0.0674355
+Ridge,Grid Search,2021,Sulawesi Selatan,0,6597.87,6347.42,0.103786,0.0618868
+Ridge,Grid Search,2021,Sulawesi Tengah,0,1353.85,1346.74,0.0651262,0.0595346
+Ridge,Grid Search,2021,Sulawesi Tenggara,0,1149.84,1139.35,0.0811644,0.0712979
+Ridge,Grid Search,2021,Sulawesi Utara,0,1940.26,1956.66,0.041879,0.0506863
+Ridge,Grid Search,2021,Sumatera Barat,0,3646.2,3646.74,0.0632553,0.0634141
+Ridge,Grid Search,2021,Sumatera Selatan,0,5593.93,5638.4,0.0537784,0.0621565
+Ridge,Grid Search,2021,Sumatera Utara,0,11748.4,11757.2,0.0496344,0.0504165
+Random Forest,Default,2021,Aceh,0,3074.47,3116.77,0.04645,0.0608484
+Random Forest,Default,2021,Bali,0,4708.02,5327.25,-0.0482811,0.0768959
+Random Forest,Default,2021,Bengkulu,0,1058.61,1077.5,0.0445194,0.0631598
+Random Forest,Default,2021,DI Yogyakarta,0,3108.38,3215.74,0.0318479,0.0674863
+Random Forest,Default,2021,DKI Jakarta + Banten,0,56540.2,57440.6,0.0386658,0.0552067
+Random Forest,Default,2021,Gorontalo,0,638.71,639.445,0.0617385,0.0629599
+Random Forest,Default,2021,Jambi,0,2111.92,2139.52,0.0503929,0.0641184
+Random Forest,Default,2021,Jawa Barat,0,53318,51514.5,0.0762131,0.0398099
+Random Forest,Default,2021,Jawa Tengah,0,26661.2,26141.8,0.0625896,0.0418902
+Random Forest,Default,2021,Jawa Timur,0,39457.2,38686.3,0.049015,0.0285199
+Random Forest,Default,2021,Kalimantan Barat,0,2912.98,2890.48,0.0726561,0.0643697
+Random Forest,Default,2021,Kalimantan Selatan,0,3050.71,3118.55,0.0380095,0.0610922
+Random Forest,Default,2021,Kalimantan Tengah,0,1597.89,1585.6,0.069753,0.0615229
+Random Forest,Default,2021,Kalimantan Timur + Utara,0,4301.94,4373.56,0.0431828,0.0605497
+Random Forest,Default,2021,Kep. Bangka Belitung,0,1369.2,1278.74,0.12459,0.0502948
+Random Forest,Default,2021,Kepulauan Riau,0,912.84,938.213,0.0284362,0.0570222
+Random Forest,Default,2021,Lampung,0,5176.94,5271.86,0.0439442,0.0630848
+Random Forest,Default,2021,Maluku,1,582.88,555.987,0.0633974,0.0143339
+Random Forest,Default,2021,Maluku Utara,0,637.04,609.611,0.0773003,0.0309156
+Random Forest,Default,2021,Nusa Tenggara Barat,0,2290.19,2320.43,0.0654921,0.0795601
+Random Forest,Default,2021,Nusa Tenggara Timur,1,1160.16,1246.8,0.0235291,0.0999683
+Random Forest,Default,2021,Papua,1,1237.64,1190.56,0.092945,0.0513696
+Random Forest,Default,2021,Papua Barat,1,583.21,568.64,0.0652821,0.0386693
+Random Forest,Default,2021,Riau,0,6108.32,5272.09,0.229768,0.0614124
+Random Forest,Default,2021,Sulawesi Barat,0,439.49,465.333,0.0366308,0.0975876
+Random Forest,Default,2021,Sulawesi Selatan,0,6597.87,6317.19,0.103786,0.0568305
+Random Forest,Default,2021,Sulawesi Tengah,0,1353.85,1346.83,0.0651262,0.0596034
+Random Forest,Default,2021,Sulawesi Tenggara,0,1149.84,1145.67,0.0811644,0.0772463
+Random Forest,Default,2021,Sulawesi Utara,0,1940.26,1965.62,0.041879,0.0554956
+Random Forest,Default,2021,Sumatera Barat,0,3646.2,3625.62,0.0632553,0.057255
+Random Forest,Default,2021,Sumatera Selatan,0,5593.93,5632.95,0.0537784,0.0611295
+Random Forest,Default,2021,Sumatera Utara,0,11748.4,11731,0.0496344,0.0480763
+Random Forest,Grid Search,2021,Aceh,0,3074.47,3108.54,0.04645,0.0580462
+Random Forest,Grid Search,2021,Bali,0,4708.02,5128.81,-0.0482811,0.0367807
+Random Forest,Grid Search,2021,Bengkulu,0,1058.61,1074.12,0.0445194,0.0598241
+Random Forest,Grid Search,2021,DI Yogyakarta,0,3108.38,3214.76,0.0318479,0.0671622
+Random Forest,Grid Search,2021,DKI Jakarta + Banten,0,56540.2,55448.9,0.0386658,0.0186187
+Random Forest,Grid Search,2021,Gorontalo,0,638.71,637.154,0.0617385,0.059152
+Random Forest,Grid Search,2021,Jambi,0,2111.92,2134.51,0.0503929,0.0616307
+Random Forest,Grid Search,2021,Jawa Barat,0,53318,51325.7,0.0762131,0.0359993
+Random Forest,Grid Search,2021,Jawa Tengah,0,26661.2,26239.8,0.0625896,0.0457956
+Random Forest,Grid Search,2021,Jawa Timur,0,39457.2,38901.7,0.049015,0.0342477
+Random Forest,Grid Search,2021,Kalimantan Barat,0,2912.98,2886.75,0.0726561,0.062997
+Random Forest,Grid Search,2021,Kalimantan Selatan,0,3050.71,3113.29,0.0380095,0.0593015
+Random Forest,Grid Search,2021,Kalimantan Tengah,0,1597.89,1584.57,0.069753,0.0608386
+Random Forest,Grid Search,2021,Kalimantan Timur + Utara,0,4301.94,4369.42,0.0431828,0.0595472
+Random Forest,Grid Search,2021,Kep. Bangka Belitung,0,1369.2,1278.71,0.12459,0.0502705
+Random Forest,Grid Search,2021,Kepulauan Riau,0,912.84,937.828,0.0284362,0.0565888
+Random Forest,Grid Search,2021,Lampung,0,5176.94,5260.24,0.0439442,0.0607419
+Random Forest,Grid Search,2021,Maluku,1,582.88,572.289,0.0633974,0.044076
+Random Forest,Grid Search,2021,Maluku Utara,0,637.04,621.841,0.0773003,0.0515969
+Random Forest,Grid Search,2021,Nusa Tenggara Barat,0,2290.19,2330.43,0.0654921,0.0842144
+Random Forest,Grid Search,2021,Nusa Tenggara Timur,1,1160.16,1251.86,0.0235291,0.104426
+Random Forest,Grid Search,2021,Papua,1,1237.64,1193.17,0.092945,0.0536701
+Random Forest,Grid Search,2021,Papua Barat,1,583.21,573.375,0.0652821,0.0473176
+Random Forest,Grid Search,2021,Riau,0,6108.32,5266.18,0.229768,0.0602221
+Random Forest,Grid Search,2021,Sulawesi Barat,0,439.49,466.312,0.0366308,0.0998969
+Random Forest,Grid Search,2021,Sulawesi Selatan,0,6597.87,6336.25,0.103786,0.0600188
+Random Forest,Grid Search,2021,Sulawesi Tengah,0,1353.85,1344.25,0.0651262,0.0575698
+Random Forest,Grid Search,2021,Sulawesi Tenggara,0,1149.84,1142.27,0.0811644,0.0740453
+Random Forest,Grid Search,2021,Sulawesi Utara,0,1940.26,1961.3,0.041879,0.0531792
+Random Forest,Grid Search,2021,Sumatera Barat,0,3646.2,3632.04,0.0632553,0.0591268
+Random Forest,Grid Search,2021,Sumatera Selatan,0,5593.93,5642.59,0.0537784,0.0629445
+Random Forest,Grid Search,2021,Sumatera Utara,0,11748.4,11756.3,0.0496344,0.0503399
+XGBoost,Default,2021,Aceh,0,3074.47,3104.89,0.04645,0.0568036
+XGBoost,Default,2021,Bali,0,4708.02,5404.22,-0.0482811,0.0924544
+XGBoost,Default,2021,Bengkulu,0,1058.61,1061.4,0.0445194,0.047268
+XGBoost,Default,2021,DI Yogyakarta,0,3108.38,3185.15,0.0318479,0.0573315
+XGBoost,Default,2021,DKI Jakarta + Banten,0,56540.2,60718.7,0.0386658,0.115426
+XGBoost,Default,2021,Gorontalo,0,638.71,637.852,0.0617385,0.0603115
+XGBoost,Default,2021,Jambi,0,2111.92,2136.69,0.0503929,0.0627138
+XGBoost,Default,2021,Jawa Barat,0,53318,56802.3,0.0762131,0.146542
+XGBoost,Default,2021,Jawa Tengah,0,26661.2,26169.3,0.0625896,0.0429878
+XGBoost,Default,2021,Jawa Timur,0,39457.2,38238.8,0.049015,0.0166219
+XGBoost,Default,2021,Kalimantan Barat,0,2912.98,2889.43,0.0726561,0.0639848
+XGBoost,Default,2021,Kalimantan Selatan,0,3050.71,3109.75,0.0380095,0.0580969
+XGBoost,Default,2021,Kalimantan Tengah,0,1597.89,1587.05,0.069753,0.0624956
+XGBoost,Default,2021,Kalimantan Timur + Utara,0,4301.94,4363.85,0.0431828,0.058195
+XGBoost,Default,2021,Kep. Bangka Belitung,0,1369.2,1280.73,0.12459,0.0519256
+XGBoost,Default,2021,Kepulauan Riau,0,912.84,929.957,0.0284362,0.0477208
+XGBoost,Default,2021,Lampung,0,5176.94,5263.62,0.0439442,0.0614233
+XGBoost,Default,2021,Maluku,1,582.88,546.896,0.0633974,-0.00225192
+XGBoost,Default,2021,Maluku Utara,0,637.04,604.41,0.0773003,0.0221195
+XGBoost,Default,2021,Nusa Tenggara Barat,0,2290.19,2308.53,0.0654921,0.0740231
+XGBoost,Default,2021,Nusa Tenggara Timur,1,1160.16,1250.84,0.0235291,0.103526
+XGBoost,Default,2021,Papua,1,1237.64,1190.8,0.092945,0.0515784
+XGBoost,Default,2021,Papua Barat,1,583.21,559.989,0.0652821,0.0228675
+XGBoost,Default,2021,Riau,0,6108.32,5260.56,0.229768,0.0590906
+XGBoost,Default,2021,Sulawesi Barat,0,439.49,457.475,0.0366308,0.0790517
+XGBoost,Default,2021,Sulawesi Selatan,0,6597.87,6277.78,0.103786,0.0502363
+XGBoost,Default,2021,Sulawesi Tengah,0,1353.85,1302.68,0.0651262,0.024866
+XGBoost,Default,2021,Sulawesi Tenggara,0,1149.84,1161.59,0.0811644,0.0922114
+XGBoost,Default,2021,Sulawesi Utara,0,1940.26,1960.28,0.041879,0.0526278
+XGBoost,Default,2021,Sumatera Barat,0,3646.2,3634.55,0.0632553,0.0598593
+XGBoost,Default,2021,Sumatera Selatan,0,5593.93,5612.65,0.0537784,0.0573046
+XGBoost,Default,2021,Sumatera Utara,0,11748.4,11659.4,0.0496344,0.0416799
+XGBoost,Grid Search,2021,Aceh,0,3074.47,3102.99,0.04645,0.0561582
+XGBoost,Grid Search,2021,Bali,0,4708.02,5219,-0.0482811,0.0550125
+XGBoost,Grid Search,2021,Bengkulu,0,1058.61,1070.41,0.0445194,0.056159
+XGBoost,Grid Search,2021,DI Yogyakarta,0,3108.38,3189.61,0.0318479,0.0588113
+XGBoost,Grid Search,2021,DKI Jakarta + Banten,0,56540.2,58060.3,0.0386658,0.0665907
+XGBoost,Grid Search,2021,Gorontalo,0,638.71,636.003,0.0617385,0.0572389
+XGBoost,Grid Search,2021,Jambi,0,2111.92,2129.42,0.0503929,0.0590959
+XGBoost,Grid Search,2021,Jawa Barat,0,53318,52982.3,0.0762131,0.0694371
+XGBoost,Grid Search,2021,Jawa Tengah,0,26661.2,26395.3,0.0625896,0.0519945
+XGBoost,Grid Search,2021,Jawa Timur,0,39457.2,39030.2,0.049015,0.0376624
+XGBoost,Grid Search,2021,Kalimantan Barat,0,2912.98,2878.04,0.0726561,0.0597884
+XGBoost,Grid Search,2021,Kalimantan Selatan,0,3050.71,3104.05,0.0380095,0.0561582
+XGBoost,Grid Search,2021,Kalimantan Tengah,0,1597.89,1583.09,0.069753,0.0598456
+XGBoost,Grid Search,2021,Kalimantan Timur + Utara,0,4301.94,4363.68,0.0431828,0.0581534
+XGBoost,Grid Search,2021,Kep. Bangka Belitung,0,1369.2,1283.2,0.12459,0.0539519
+XGBoost,Grid Search,2021,Kepulauan Riau,0,912.84,935.456,0.0284362,0.0539156
+XGBoost,Grid Search,2021,Lampung,0,5176.94,5249.36,0.0439442,0.0585486
+XGBoost,Grid Search,2021,Maluku,1,582.88,573.003,0.0633974,0.0453771
+XGBoost,Grid Search,2021,Maluku Utara,0,637.04,625.442,0.0773003,0.0576871
+XGBoost,Grid Search,2021,Nusa Tenggara Barat,0,2290.19,2301.29,0.0654921,0.0706551
+XGBoost,Grid Search,2021,Nusa Tenggara Timur,1,1160.16,1229.69,0.0235291,0.0848728
+XGBoost,Grid Search,2021,Papua,1,1237.64,1189.45,0.092945,0.050385
+XGBoost,Grid Search,2021,Papua Barat,1,583.21,572.989,0.0652821,0.0466118
+XGBoost,Grid Search,2021,Riau,0,6108.32,5264.25,0.229768,0.0598345
+XGBoost,Grid Search,2021,Sulawesi Barat,0,439.49,456.33,0.0366308,0.0763523
+XGBoost,Grid Search,2021,Sulawesi Selatan,0,6597.87,6302.09,0.103786,0.0543035
+XGBoost,Grid Search,2021,Sulawesi Tengah,0,1353.85,1336.52,0.0651262,0.0514938
+XGBoost,Grid Search,2021,Sulawesi Tenggara,0,1149.84,1142.9,0.0811644,0.0746419
+XGBoost,Grid Search,2021,Sulawesi Utara,0,1940.26,1961.11,0.041879,0.0530736
+XGBoost,Grid Search,2021,Sumatera Barat,0,3646.2,3612.68,0.0632553,0.0534798
+XGBoost,Grid Search,2021,Sumatera Selatan,0,5593.93,5619.29,0.0537784,0.058556
+XGBoost,Grid Search,2021,Sumatera Utara,0,11748.4,11776.9,0.0496344,0.0521813
+Naive,Default,2022,Aceh,0,3154.01,3217.28,0.0258711,0.04645
+Naive,Default,2022,Bali,0,5470.51,4480.71,0.161956,-0.0482811
+Naive,Default,2022,Bengkulu,0,1087.22,1105.74,0.027026,0.0445194
+Naive,Default,2022,DI Yogyakarta,0,3326.61,3207.38,0.070207,0.0318479
+Naive,Default,2022,DKI Jakarta + Banten,0,61284,58726.4,0.0839005,0.0386658
+Naive,Default,2022,Gorontalo,0,674.05,678.143,0.0553303,0.0617385
+Naive,Default,2022,Jambi,0,2234.86,2218.35,0.0582124,0.0503929
+Naive,Default,2022,Jawa Barat,0,56226.1,57381.6,0.0545423,0.0762131
+Naive,Default,2022,Jawa Tengah,0,27564.6,28329.9,0.0338875,0.0625896
+Naive,Default,2022,Jawa Timur,0,40546.9,41391.2,0.027617,0.049015
+Naive,Default,2022,Kalimantan Barat,0,3034.85,3124.63,0.0418369,0.0726561
+Naive,Default,2022,Kalimantan Selatan,0,3298.88,3166.67,0.0813483,0.0380095
+Naive,Default,2022,Kalimantan Tengah,0,1688.28,1709.35,0.0565683,0.069753
+Naive,Default,2022,Kalimantan Timur + Utara,0,4479.3,4487.71,0.0412279,0.0431828
+Naive,Default,2022,Kep. Bangka Belitung,0,1484.13,1539.79,0.0839395,0.12459
+Naive,Default,2022,Kepulauan Riau,0,946.55,938.798,0.0369287,0.0284362
+Naive,Default,2022,Lampung,0,5382.48,5404.44,0.039703,0.0439442
+Naive,Default,2022,Maluku,1,607.1,619.833,0.0415523,0.0633974
+Naive,Default,2022,Maluku Utara,0,672.32,686.283,0.0553811,0.0773003
+Naive,Default,2022,Nusa Tenggara Barat,0,2359.31,2440.18,0.0301809,0.0654921
+Naive,Default,2022,Nusa Tenggara Timur,1,1206.91,1187.46,0.0402962,0.0235291
+Naive,Default,2022,Papua,1,1280.52,1352.67,0.0346466,0.092945
+Naive,Default,2022,Papua Barat,1,621.46,621.283,0.0655853,0.0652821
+Naive,Default,2022,Riau,0,7691.64,7511.82,0.259207,0.229768
+Naive,Default,2022,Sulawesi Barat,0,470.21,455.589,0.0698992,0.0366308
+Naive,Default,2022,Sulawesi Selatan,0,7856.64,7282.64,0.190784,0.103786
+Naive,Default,2022,Sulawesi Tengah,0,1420.38,1442.02,0.0491413,0.0651262
+Naive,Default,2022,Sulawesi Tenggara,0,1213.9,1243.17,0.0557121,0.0811644
+Naive,Default,2022,Sulawesi Utara,0,1966.05,2021.52,0.013292,0.041879
+Naive,Default,2022,Sumatera Barat,0,3630.43,3876.84,-0.00432505,0.0632553
+Naive,Default,2022,Sumatera Selatan,0,5878.31,5894.76,0.0508372,0.0537784
+Naive,Default,2022,Sumatera Utara,0,12059.8,12331.5,0.0265066,0.0496344
+Ridge,Default,2022,Aceh,0,3154.01,3245.05,0.0258711,0.0554817
+Ridge,Default,2022,Bali,0,5470.51,5005.72,0.161956,0.0632331
+Ridge,Default,2022,Bengkulu,0,1087.22,1133.28,0.027026,0.0705337
+Ridge,Default,2022,DI Yogyakarta,0,3326.61,3299.79,0.070207,0.061579
+Ridge,Default,2022,DKI Jakarta + Banten,0,61284,57313.4,0.0839005,0.0136746
+Ridge,Default,2022,Gorontalo,0,674.05,678.556,0.0553303,0.0623853
+Ridge,Default,2022,Jambi,0,2234.86,2251.83,0.0582124,0.066248
+Ridge,Default,2022,Jawa Barat,0,56226.1,54584.1,0.0545423,0.023746
+Ridge,Default,2022,Jawa Tengah,0,27564.6,27719.2,0.0338875,0.039686
+Ridge,Default,2022,Jawa Timur,0,40546.9,40808.6,0.027617,0.0342504
+Ridge,Default,2022,Kalimantan Barat,0,3034.85,3080.58,0.0418369,0.0575348
+Ridge,Default,2022,Kalimantan Selatan,0,3298.88,3224.61,0.0813483,0.0570015
+Ridge,Default,2022,Kalimantan Tengah,0,1688.28,1690.95,0.0565683,0.0582389
+Ridge,Default,2022,Kalimantan Timur + Utara,0,4479.3,4507.85,0.0412279,0.0478652
+Ridge,Default,2022,Kep. Bangka Belitung,0,1484.13,1399.97,0.0839395,0.0224706
+Ridge,Default,2022,Kepulauan Riau,0,946.55,963.022,0.0369287,0.0549731
+Ridge,Default,2022,Lampung,0,5382.48,5487.81,0.039703,0.0600499
+Ridge,Default,2022,Maluku,1,607.1,613.425,0.0415523,0.0524041
+Ridge,Default,2022,Maluku Utara,0,672.32,684.505,0.0553811,0.0745089
+Ridge,Default,2022,Nusa Tenggara Barat,0,2359.31,2483.68,0.0301809,0.0844876
+Ridge,Default,2022,Nusa Tenggara Timur,1,1206.91,1293.36,0.0402962,0.114809
+Ridge,Default,2022,Papua,1,1280.52,1303.67,0.0346466,0.0533516
+Ridge,Default,2022,Papua Barat,1,621.46,612.142,0.0655853,0.0496076
+Ridge,Default,2022,Riau,0,7691.64,6050.3,0.259207,-0.00949844
+Ridge,Default,2022,Sulawesi Barat,0,470.21,479.97,0.0698992,0.0921057
+Ridge,Default,2022,Sulawesi Selatan,0,7856.64,6805.59,0.190784,0.0314822
+Ridge,Default,2022,Sulawesi Tengah,0,1420.38,1454.21,0.0491413,0.0741308
+Ridge,Default,2022,Sulawesi Tenggara,0,1213.9,1233.6,0.0557121,0.0728411
+Ridge,Default,2022,Sulawesi Utara,0,1966.05,2033.49,0.013292,0.0480512
+Ridge,Default,2022,Sumatera Barat,0,3630.43,3802.33,-0.00432505,0.0428209
+Ridge,Default,2022,Sumatera Selatan,0,5878.31,5883.86,0.0508372,0.0518296
+Ridge,Default,2022,Sumatera Utara,0,12059.8,12247.8,0.0265066,0.0425076
+Ridge,Grid Search,2022,Aceh,0,3154.01,3255.39,0.0258711,0.0588465
+Ridge,Grid Search,2022,Bali,0,5470.51,4968.45,0.161956,0.0553157
+Ridge,Grid Search,2022,Bengkulu,0,1087.22,1128.93,0.027026,0.0664305
+Ridge,Grid Search,2022,DI Yogyakarta,0,3326.61,3294.81,0.070207,0.0599762
+Ridge,Grid Search,2022,DKI Jakarta + Banten,0,61284,57540.9,0.0839005,0.0176987
+Ridge,Grid Search,2022,Gorontalo,0,674.05,679.048,0.0553303,0.0631559
+Ridge,Grid Search,2022,Jambi,0,2234.86,2244.84,0.0582124,0.0629384
+Ridge,Grid Search,2022,Jawa Barat,0,56226.1,55092.5,0.0545423,0.0332804
+Ridge,Grid Search,2022,Jawa Tengah,0,27564.6,27885.5,0.0338875,0.0459223
+Ridge,Grid Search,2022,Jawa Timur,0,40546.9,41020.2,0.027617,0.0396123
+Ridge,Grid Search,2022,Kalimantan Barat,0,3034.85,3085.26,0.0418369,0.0591411
+Ridge,Grid Search,2022,Kalimantan Selatan,0,3298.88,3227.02,0.0813483,0.0577921
+Ridge,Grid Search,2022,Kalimantan Tengah,0,1688.28,1693.17,0.0565683,0.0596271
+Ridge,Grid Search,2022,Kalimantan Timur + Utara,0,4479.3,4518.72,0.0412279,0.0503906
+Ridge,Grid Search,2022,Kep. Bangka Belitung,0,1484.13,1416.84,0.0839395,0.0347922
+Ridge,Grid Search,2022,Kepulauan Riau,0,946.55,962.683,0.0369287,0.0546017
+Ridge,Grid Search,2022,Lampung,0,5382.48,5479.02,0.039703,0.0583511
+Ridge,Grid Search,2022,Maluku,1,607.1,617.424,0.0415523,0.0592635
+Ridge,Grid Search,2022,Maluku Utara,0,672.32,681.874,0.0553811,0.0703794
+Ridge,Grid Search,2022,Nusa Tenggara Barat,0,2359.31,2463.48,0.0301809,0.0756657
+Ridge,Grid Search,2022,Nusa Tenggara Timur,1,1206.91,1270.43,0.0402962,0.0950452
+Ridge,Grid Search,2022,Papua,1,1280.52,1310.9,0.0346466,0.0591941
+Ridge,Grid Search,2022,Papua Barat,1,621.46,615.674,0.0655853,0.0556651
+Ridge,Grid Search,2022,Riau,0,7691.64,6225.21,0.259207,0.019136
+Ridge,Grid Search,2022,Sulawesi Barat,0,470.21,473.832,0.0698992,0.0781409
+Ridge,Grid Search,2022,Sulawesi Selatan,0,7856.64,6870.15,0.190784,0.0412683
+Ridge,Grid Search,2022,Sulawesi Tengah,0,1420.38,1448.29,0.0491413,0.0697532
+Ridge,Grid Search,2022,Sulawesi Tenggara,0,1213.9,1227.97,0.0557121,0.0679449
+Ridge,Grid Search,2022,Sulawesi Utara,0,1966.05,2038.93,0.013292,0.0508562
+Ridge,Grid Search,2022,Sumatera Barat,0,3630.43,3824.31,-0.00432505,0.0488476
+Ridge,Grid Search,2022,Sumatera Selatan,0,5878.31,5895.02,0.0508372,0.0538249
+Ridge,Grid Search,2022,Sumatera Utara,0,12059.8,12299.4,0.0265066,0.0469012
+Random Forest,Default,2022,Aceh,0,3154.01,3257.36,0.0258711,0.059487
+Random Forest,Default,2022,Bali,0,5470.51,4928.1,0.161956,0.0467467
+Random Forest,Default,2022,Bengkulu,0,1087.22,1122.42,0.027026,0.0602753
+Random Forest,Default,2022,DI Yogyakarta,0,3326.61,3298.02,0.070207,0.0610107
+Random Forest,Default,2022,DKI Jakarta + Banten,0,61284,56618.4,0.0839005,0.00138378
+Random Forest,Default,2022,Gorontalo,0,674.05,678.702,0.0553303,0.0626145
+Random Forest,Default,2022,Jambi,0,2234.86,2243.13,0.0582124,0.0621302
+Random Forest,Default,2022,Jawa Barat,0,56226.1,55103.9,0.0545423,0.0334958
+Random Forest,Default,2022,Jawa Tengah,0,27564.6,27622.3,0.0338875,0.0360492
+Random Forest,Default,2022,Jawa Timur,0,40546.9,40965.5,0.027617,0.0382257
+Random Forest,Default,2022,Kalimantan Barat,0,3034.85,3098.95,0.0418369,0.0638423
+Random Forest,Default,2022,Kalimantan Selatan,0,3298.88,3239.27,0.0813483,0.0618076
+Random Forest,Default,2022,Kalimantan Tengah,0,1688.28,1701.42,0.0565683,0.0647933
+Random Forest,Default,2022,Kalimantan Timur + Utara,0,4479.3,4577.61,0.0412279,0.0640808
+Random Forest,Default,2022,Kep. Bangka Belitung,0,1484.13,1448.43,0.0839395,0.0578657
+Random Forest,Default,2022,Kepulauan Riau,0,946.55,969.835,0.0369287,0.0624371
+Random Forest,Default,2022,Lampung,0,5382.48,5500.21,0.039703,0.0624435
+Random Forest,Default,2022,Maluku,1,607.1,604.84,0.0415523,0.0376745
+Random Forest,Default,2022,Maluku Utara,0,672.32,669.901,0.0553811,0.0515845
+Random Forest,Default,2022,Nusa Tenggara Barat,0,2359.31,2497.44,0.0301809,0.0904964
+Random Forest,Default,2022,Nusa Tenggara Timur,1,1206.91,1271.48,0.0402962,0.0959532
+Random Forest,Default,2022,Papua,1,1280.52,1314.77,0.0346466,0.0623216
+Random Forest,Default,2022,Papua Barat,1,621.46,612.83,0.0655853,0.0507872
+Random Forest,Default,2022,Riau,0,7691.64,6361.1,0.259207,0.0413837
+Random Forest,Default,2022,Sulawesi Barat,0,470.21,476.44,0.0698992,0.0840754
+Random Forest,Default,2022,Sulawesi Selatan,0,7856.64,6828.52,0.190784,0.034959
+Random Forest,Default,2022,Sulawesi Tengah,0,1420.38,1442.01,0.0491413,0.0651207
+Random Forest,Default,2022,Sulawesi Tenggara,0,1213.9,1229,0.0557121,0.068845
+Random Forest,Default,2022,Sulawesi Utara,0,1966.05,2051.81,0.013292,0.0574906
+Random Forest,Default,2022,Sumatera Barat,0,3630.43,3795.41,-0.00432505,0.0409226
+Random Forest,Default,2022,Sumatera Selatan,0,5878.31,5942.19,0.0508372,0.0622569
+Random Forest,Default,2022,Sumatera Utara,0,12059.8,12423.4,0.0265066,0.0574587
+Random Forest,Grid Search,2022,Aceh,0,3154.01,3253.27,0.0258711,0.058157
+Random Forest,Grid Search,2022,Bali,0,5470.51,4906.52,0.161956,0.0421623
+Random Forest,Grid Search,2022,Bengkulu,0,1087.22,1121.47,0.027026,0.0593832
+Random Forest,Grid Search,2022,DI Yogyakarta,0,3326.61,3296.07,0.070207,0.0603811
+Random Forest,Grid Search,2022,DKI Jakarta + Banten,0,61284,57258.6,0.0839005,0.0127063
+Random Forest,Grid Search,2022,Gorontalo,0,674.05,677.304,0.0553303,0.0604242
+Random Forest,Grid Search,2022,Jambi,0,2234.86,2240.73,0.0582124,0.0609907
+Random Forest,Grid Search,2022,Jawa Barat,0,56226.1,55210.6,0.0545423,0.0354951
+Random Forest,Grid Search,2022,Jawa Tengah,0,27564.6,27652.3,0.0338875,0.0371767
+Random Forest,Grid Search,2022,Jawa Timur,0,40546.9,40966,0.027617,0.0382382
+Random Forest,Grid Search,2022,Kalimantan Barat,0,3034.85,3096.03,0.0418369,0.06284
+Random Forest,Grid Search,2022,Kalimantan Selatan,0,3298.88,3232.41,0.0813483,0.0595585
+Random Forest,Grid Search,2022,Kalimantan Tengah,0,1688.28,1699.28,0.0565683,0.0634519
+Random Forest,Grid Search,2022,Kalimantan Timur + Utara,0,4479.3,4559.42,0.0412279,0.0598512
+Random Forest,Grid Search,2022,Kep. Bangka Belitung,0,1484.13,1444.16,0.0839395,0.0547466
+Random Forest,Grid Search,2022,Kepulauan Riau,0,946.55,963.831,0.0369287,0.0558592
+Random Forest,Grid Search,2022,Lampung,0,5382.48,5483.24,0.039703,0.0591666
+Random Forest,Grid Search,2022,Maluku,1,607.1,612.418,0.0415523,0.0506752
+Random Forest,Grid Search,2022,Maluku Utara,0,672.32,676.942,0.0553811,0.0626368
+Random Forest,Grid Search,2022,Nusa Tenggara Barat,0,2359.31,2500.32,0.0301809,0.0917533
+Random Forest,Grid Search,2022,Nusa Tenggara Timur,1,1206.91,1273.4,0.0402962,0.0976074
+Random Forest,Grid Search,2022,Papua,1,1280.52,1314.72,0.0346466,0.0622794
+Random Forest,Grid Search,2022,Papua Barat,1,621.46,614.095,0.0655853,0.0529574
+Random Forest,Grid Search,2022,Riau,0,7691.64,6381.63,0.259207,0.0447435
+Random Forest,Grid Search,2022,Sulawesi Barat,0,470.21,476.615,0.0698992,0.0844738
+Random Forest,Grid Search,2022,Sulawesi Selatan,0,7856.64,6867.93,0.190784,0.0409311
+Random Forest,Grid Search,2022,Sulawesi Tengah,0,1420.38,1441.59,0.0491413,0.0648077
+Random Forest,Grid Search,2022,Sulawesi Tenggara,0,1213.9,1227.74,0.0557121,0.0677459
+Random Forest,Grid Search,2022,Sulawesi Utara,0,1966.05,2046.83,0.013292,0.0549253
+Random Forest,Grid Search,2022,Sumatera Barat,0,3630.43,3799.73,-0.00432505,0.0421062
+Random Forest,Grid Search,2022,Sumatera Selatan,0,5878.31,5925.83,0.0508372,0.0593328
+Random Forest,Grid Search,2022,Sumatera Utara,0,12059.8,12396.6,0.0265066,0.0551728
+XGBoost,Default,2022,Aceh,0,3154.01,3220.42,0.0258711,0.04747
+XGBoost,Default,2022,Bali,0,5470.51,4790.2,0.161956,0.0174554
+XGBoost,Default,2022,Bengkulu,0,1087.22,1115.01,0.027026,0.0532783
+XGBoost,Default,2022,DI Yogyakarta,0,3326.61,3244.87,0.070207,0.0439112
+XGBoost,Default,2022,DKI Jakarta + Banten,0,61284,54906.6,0.0839005,-0.0288928
+XGBoost,Default,2022,Gorontalo,0,674.05,674.513,0.0553303,0.0560554
+XGBoost,Default,2022,Jambi,0,2234.86,2225.51,0.0582124,0.0537842
+XGBoost,Default,2022,Jawa Barat,0,56226.1,54964.3,0.0545423,0.0308759
+XGBoost,Default,2022,Jawa Tengah,0,27564.6,27721.2,0.0338875,0.0397597
+XGBoost,Default,2022,Jawa Timur,0,40546.9,40575.2,0.027617,0.028334
+XGBoost,Default,2022,Kalimantan Barat,0,3034.85,3084.8,0.0418369,0.0589849
+XGBoost,Default,2022,Kalimantan Selatan,0,3298.88,3268.39,0.0813483,0.0713543
+XGBoost,Default,2022,Kalimantan Tengah,0,1688.28,1717.95,0.0565683,0.0751376
+XGBoost,Default,2022,Kalimantan Timur + Utara,0,4479.3,4602.64,0.0412279,0.0698978
+XGBoost,Default,2022,Kep. Bangka Belitung,0,1484.13,1446.24,0.0839395,0.0562694
+XGBoost,Default,2022,Kepulauan Riau,0,946.55,979.632,0.0369287,0.0731699
+XGBoost,Default,2022,Lampung,0,5382.48,5500.55,0.039703,0.0625089
+XGBoost,Default,2022,Maluku,1,607.1,592.701,0.0415523,0.0168484
+XGBoost,Default,2022,Maluku Utara,0,672.32,677.722,0.0553811,0.0638604
+XGBoost,Default,2022,Nusa Tenggara Barat,0,2359.31,2492.46,0.0301809,0.0883223
+XGBoost,Default,2022,Nusa Tenggara Timur,1,1206.91,1268.65,0.0402962,0.0935128
+XGBoost,Default,2022,Papua,1,1280.52,1325.31,0.0346466,0.0708355
+XGBoost,Default,2022,Papua Barat,1,621.46,616.216,0.0655853,0.0565937
+XGBoost,Default,2022,Riau,0,7691.64,6319.69,0.259207,0.0346044
+XGBoost,Default,2022,Sulawesi Barat,0,470.21,475.049,0.0698992,0.0809106
+XGBoost,Default,2022,Sulawesi Selatan,0,7856.64,6820.49,0.190784,0.0337415
+XGBoost,Default,2022,Sulawesi Tengah,0,1420.38,1447,0.0491413,0.0688049
+XGBoost,Default,2022,Sulawesi Tenggara,0,1213.9,1240.21,0.0557121,0.0785934
+XGBoost,Default,2022,Sulawesi Utara,0,1966.05,2039.76,0.013292,0.0512812
+XGBoost,Default,2022,Sumatera Barat,0,3630.43,3807.97,-0.00432505,0.0443659
+XGBoost,Default,2022,Sumatera Selatan,0,5878.31,5926.83,0.0508372,0.0595104
+XGBoost,Default,2022,Sumatera Utara,0,12059.8,12379.1,0.0265066,0.053684
+XGBoost,Grid Search,2022,Aceh,0,3154.01,3256.29,0.0258711,0.0591387
+XGBoost,Grid Search,2022,Bali,0,5470.51,4858.15,0.161956,0.0318877
+XGBoost,Grid Search,2022,Bengkulu,0,1087.22,1121.42,0.027026,0.0593293
+XGBoost,Grid Search,2022,DI Yogyakarta,0,3326.61,3296.45,0.070207,0.0605036
+XGBoost,Grid Search,2022,DKI Jakarta + Banten,0,61284,57984.6,0.0839005,0.0255463
+XGBoost,Grid Search,2022,Gorontalo,0,674.05,677.15,0.0553303,0.0601833
+XGBoost,Grid Search,2022,Jambi,0,2234.86,2240.47,0.0582124,0.0608692
+XGBoost,Grid Search,2022,Jawa Barat,0,56226.1,55458.7,0.0545423,0.0401487
+XGBoost,Grid Search,2022,Jawa Tengah,0,27564.6,27718.3,0.0338875,0.0396512
+XGBoost,Grid Search,2022,Jawa Timur,0,40546.9,41020.1,0.027617,0.03961
+XGBoost,Grid Search,2022,Kalimantan Barat,0,3034.85,3093.37,0.0418369,0.0619259
+XGBoost,Grid Search,2022,Kalimantan Selatan,0,3298.88,3233.35,0.0813483,0.0598686
+XGBoost,Grid Search,2022,Kalimantan Tengah,0,1688.28,1697.1,0.0565683,0.0620851
+XGBoost,Grid Search,2022,Kalimantan Timur + Utara,0,4479.3,4555.02,0.0412279,0.0588297
+XGBoost,Grid Search,2022,Kep. Bangka Belitung,0,1484.13,1448.17,0.0839395,0.0576782
+XGBoost,Grid Search,2022,Kepulauan Riau,0,946.55,965.111,0.0369287,0.0572622
+XGBoost,Grid Search,2022,Lampung,0,5382.48,5483.05,0.039703,0.0591304
+XGBoost,Grid Search,2022,Maluku,1,607.1,612.728,0.0415523,0.0512082
+XGBoost,Grid Search,2022,Maluku Utara,0,672.32,680.084,0.0553811,0.0675691
+XGBoost,Grid Search,2022,Nusa Tenggara Barat,0,2359.31,2479.71,0.0301809,0.0827531
+XGBoost,Grid Search,2022,Nusa Tenggara Timur,1,1206.91,1265.74,0.0402962,0.0910068
+XGBoost,Grid Search,2022,Papua,1,1280.52,1307.63,0.0346466,0.0565496
+XGBoost,Grid Search,2022,Papua Barat,1,621.46,613.448,0.0655853,0.0518475
+XGBoost,Grid Search,2022,Riau,0,7691.64,6382.05,0.259207,0.0448123
+XGBoost,Grid Search,2022,Sulawesi Barat,0,470.21,474.586,0.0698992,0.0798561
+XGBoost,Grid Search,2022,Sulawesi Selatan,0,7856.64,6883.98,0.190784,0.043364
+XGBoost,Grid Search,2022,Sulawesi Tengah,0,1420.38,1444.47,0.0491413,0.0669358
+XGBoost,Grid Search,2022,Sulawesi Tenggara,0,1213.9,1231.85,0.0557121,0.0713219
+XGBoost,Grid Search,2022,Sulawesi Utara,0,1966.05,2048.89,0.013292,0.0559856
+XGBoost,Grid Search,2022,Sumatera Barat,0,3630.43,3794.82,-0.00432505,0.0407612
+XGBoost,Grid Search,2022,Sumatera Selatan,0,5878.31,5926.8,0.0508372,0.0595057
+XGBoost,Grid Search,2022,Sumatera Utara,0,12059.8,12411.6,0.0265066,0.0564481
+Naive,Default,2023,Aceh,0,3458.3,3235.61,0.0964772,0.0258711
+Naive,Default,2023,Bali,0,6354.53,6356.49,0.161597,0.161956
+Naive,Default,2023,Bengkulu,0,1155.97,1116.6,0.0632347,0.027026
+Naive,Default,2023,DI Yogyakarta,0,3564.23,3560.16,0.0714301,0.070207
+Naive,Default,2023,DKI Jakarta + Banten,0,63963.8,66425.7,0.0437274,0.0839005
+Naive,Default,2023,Gorontalo,0,742.22,711.345,0.101135,0.0553303
+Naive,Default,2023,Jambi,0,2371.18,2364.96,0.0609971,0.0582124
+Naive,Default,2023,Jawa Barat,0,58564.3,59292.8,0.0415857,0.0545423
+Naive,Default,2023,Jawa Tengah,0,28431.8,28498.7,0.0314573,0.0338875
+Naive,Default,2023,Jawa Timur,0,41886.3,41666.7,0.0330339,0.027617
+Naive,Default,2023,Kalimantan Barat,0,3308.59,3161.82,0.0901989,0.0418369
+Naive,Default,2023,Kalimantan Selatan,0,3693.87,3567.24,0.119735,0.0813483
+Naive,Default,2023,Kalimantan Tengah,0,1831.08,1783.78,0.0845831,0.0565683
+Naive,Default,2023,Kalimantan Timur + Utara,0,5066.92,4663.97,0.131186,0.0412279
+Naive,Default,2023,Kep. Bangka Belitung,0,1610.81,1608.71,0.0853564,0.0839395
+Naive,Default,2023,Kepulauan Riau,0,999.6,981.505,0.0560456,0.0369287
+Naive,Default,2023,Lampung,0,5761.91,5596.18,0.0704935,0.039703
+Naive,Default,2023,Maluku,1,633.56,632.326,0.0435843,0.0415523
+Naive,Default,2023,Maluku Utara,0,1018.52,709.554,0.514933,0.0553811
+Naive,Default,2023,Nusa Tenggara Barat,0,2572.6,2430.52,0.0904036,0.0301809
+Naive,Default,2023,Nusa Tenggara Timur,1,1333.25,1255.54,0.104681,0.0402962
+Naive,Default,2023,Papua,1,1342.39,1324.89,0.0483163,0.0346466
+Naive,Default,2023,Papua Barat,1,667.98,662.219,0.074856,0.0655853
+Naive,Default,2023,Riau,0,8212.56,9685.37,0.0677255,0.259207
+Naive,Default,2023,Sulawesi Barat,0,518.33,503.077,0.102337,0.0698992
+Naive,Default,2023,Sulawesi Selatan,0,8558.03,9355.56,0.0892735,0.190784
+Naive,Default,2023,Sulawesi Tengah,0,1602.92,1490.18,0.128515,0.0491413
+Naive,Default,2023,Sulawesi Tenggara,0,1342.95,1281.53,0.10631,0.0557121
+Naive,Default,2023,Sulawesi Utara,0,2095.38,1992.18,0.0657816,0.013292
+Naive,Default,2023,Sumatera Barat,0,3810.84,3614.73,0.0496938,-0.00432505
+Naive,Default,2023,Sumatera Selatan,0,6278.5,6177.15,0.0680791,0.0508372
+Naive,Default,2023,Sumatera Utara,0,12472.8,12379.5,0.0342485,0.0265066
+Ridge,Default,2023,Aceh,0,3458.3,3326.13,0.0964772,0.0545712
+Ridge,Default,2023,Bali,0,6354.53,5624.38,0.161597,0.028127
+Ridge,Default,2023,Bengkulu,0,1155.97,1158.13,0.0632347,0.0652188
+Ridge,Default,2023,DI Yogyakarta,0,3564.23,3505.22,0.0714301,0.0536914
+Ridge,Default,2023,DKI Jakarta + Banten,0,63963.8,63145.2,0.0437274,0.0303713
+Ridge,Default,2023,Gorontalo,0,742.22,712.121,0.101135,0.0564809
+Ridge,Default,2023,Jambi,0,2371.18,2368.23,0.0609971,0.0596775
+Ridge,Default,2023,Jawa Barat,0,58564.3,58457.6,0.0415857,0.0396877
+Ridge,Default,2023,Jawa Tengah,0,28431.8,28898.9,0.0314573,0.0484045
+Ridge,Default,2023,Jawa Timur,0,41886.3,42368.2,0.0330339,0.0449185
+Ridge,Default,2023,Kalimantan Barat,0,3308.59,3225.23,0.0901989,0.0627323
+Ridge,Default,2023,Kalimantan Selatan,0,3693.87,3451.9,0.119735,0.0463849
+Ridge,Default,2023,Kalimantan Tengah,0,1831.08,1783.51,0.0845831,0.0564066
+Ridge,Default,2023,Kalimantan Timur + Utara,0,5066.92,4700.02,0.131186,0.0492759
+Ridge,Default,2023,Kep. Bangka Belitung,0,1610.81,1550.83,0.0853564,0.0449446
+Ridge,Default,2023,Kepulauan Riau,0,999.6,992.434,0.0560456,0.0484746
+Ridge,Default,2023,Lampung,0,5761.91,5676.07,0.0704935,0.054545
+Ridge,Default,2023,Maluku,1,633.56,636.803,0.0435843,0.0489268
+Ridge,Default,2023,Maluku Utara,0,1018.52,723.09,0.514933,0.075515
+Ridge,Default,2023,Nusa Tenggara Barat,0,2572.6,2525.68,0.0904036,0.0705152
+Ridge,Default,2023,Nusa Tenggara Timur,1,1333.25,1314.24,0.104681,0.08893
+Ridge,Default,2023,Papua,1,1342.39,1366.59,0.0483163,0.0672156
+Ridge,Default,2023,Papua Barat,1,667.98,650.302,0.074856,0.0464106
+Ridge,Default,2023,Riau,0,8212.56,7836.92,0.0677255,0.0188876
+Ridge,Default,2023,Sulawesi Barat,0,518.33,506.173,0.102337,0.0764836
+Ridge,Default,2023,Sulawesi Selatan,0,8558.03,8099.57,0.0892735,0.0309204
+Ridge,Default,2023,Sulawesi Tengah,0,1602.92,1518.39,0.128515,0.069004
+Ridge,Default,2023,Sulawesi Tenggara,0,1342.95,1301.51,0.10631,0.072171
+Ridge,Default,2023,Sulawesi Utara,0,2095.38,2069.29,0.0657816,0.0525104
+Ridge,Default,2023,Sumatera Barat,0,3810.84,3833.29,0.0496938,0.0558787
+Ridge,Default,2023,Sumatera Selatan,0,6278.5,6179.23,0.0680791,0.0511914
+Ridge,Default,2023,Sumatera Utara,0,12472.8,12642.4,0.0342485,0.0483108
+Ridge,Grid Search,2023,Aceh,0,3458.3,3335.39,0.0964772,0.0575072
+Ridge,Grid Search,2023,Bali,0,6354.53,5673.77,0.161597,0.0371561
+Ridge,Grid Search,2023,Bengkulu,0,1155.97,1154.91,0.0632347,0.0622558
+Ridge,Grid Search,2023,DI Yogyakarta,0,3564.23,3510.22,0.0714301,0.0551941
+Ridge,Grid Search,2023,DKI Jakarta + Banten,0,63963.8,63034.6,0.0437274,0.0285665
+Ridge,Grid Search,2023,Gorontalo,0,742.22,713.048,0.101135,0.0578562
+Ridge,Grid Search,2023,Jambi,0,2371.18,2365.52,0.0609971,0.0584642
+Ridge,Grid Search,2023,Jawa Barat,0,58564.3,58623.4,0.0415857,0.0426358
+Ridge,Grid Search,2023,Jawa Tengah,0,28431.8,28955.8,0.0314573,0.0504688
+Ridge,Grid Search,2023,Jawa Timur,0,41886.3,42409.5,0.0330339,0.0459377
+Ridge,Grid Search,2023,Kalimantan Barat,0,3308.59,3221.38,0.0901989,0.061463
+Ridge,Grid Search,2023,Kalimantan Selatan,0,3693.87,3467.9,0.119735,0.0512368
+Ridge,Grid Search,2023,Kalimantan Tengah,0,1831.08,1786.25,0.0845831,0.058029
+Ridge,Grid Search,2023,Kalimantan Timur + Utara,0,5066.92,4710.15,0.131186,0.0515376
+Ridge,Grid Search,2023,Kep. Bangka Belitung,0,1610.81,1552.67,0.0853564,0.0461789
+Ridge,Grid Search,2023,Kepulauan Riau,0,999.6,994.959,0.0560456,0.0511425
+Ridge,Grid Search,2023,Lampung,0,5761.91,5677.63,0.0704935,0.0548356
+Ridge,Grid Search,2023,Maluku,1,633.56,641.503,0.0435843,0.0566678
+Ridge,Grid Search,2023,Maluku Utara,0,1018.52,719.138,0.514933,0.0696362
+Ridge,Grid Search,2023,Nusa Tenggara Barat,0,2572.6,2512.95,0.0904036,0.0651204
+Ridge,Grid Search,2023,Nusa Tenggara Timur,1,1333.25,1303.29,0.104681,0.0798552
+Ridge,Grid Search,2023,Papua,1,1342.39,1364.48,0.0483163,0.0655685
+Ridge,Grid Search,2023,Papua Barat,1,667.98,654.661,0.074856,0.053425
+Ridge,Grid Search,2023,Riau,0,8212.56,7943.42,0.0677255,0.0327337
+Ridge,Grid Search,2023,Sulawesi Barat,0,518.33,502.278,0.102337,0.0682002
+Ridge,Grid Search,2023,Sulawesi Selatan,0,8558.03,8168.56,0.0892735,0.0397009
+Ridge,Grid Search,2023,Sulawesi Tengah,0,1602.92,1514.06,0.128515,0.0659541
+Ridge,Grid Search,2023,Sulawesi Tenggara,0,1342.95,1294.1,0.10631,0.0660699
+Ridge,Grid Search,2023,Sulawesi Utara,0,2095.38,2070.33,0.0657816,0.0530405
+Ridge,Grid Search,2023,Sumatera Barat,0,3810.84,3835.36,0.0496938,0.0564476
+Ridge,Grid Search,2023,Sumatera Selatan,0,6278.5,6191.47,0.0680791,0.0532743
+Ridge,Grid Search,2023,Sumatera Utara,0,12472.8,12666.7,0.0342485,0.0503241
+Random Forest,Default,2023,Aceh,0,3458.3,3335.23,0.0964772,0.057458
+Random Forest,Default,2023,Bali,0,6354.53,5588.84,0.161597,0.02163
+Random Forest,Default,2023,Bengkulu,0,1155.97,1148.49,0.0632347,0.0563509
+Random Forest,Default,2023,DI Yogyakarta,0,3564.23,3528.34,0.0714301,0.0606419
+Random Forest,Default,2023,DKI Jakarta + Banten,0,63963.8,62852.3,0.0437274,0.0255908
+Random Forest,Default,2023,Gorontalo,0,742.22,712.133,0.101135,0.056499
+Random Forest,Default,2023,Jambi,0,2371.18,2362.62,0.0609971,0.0571686
+Random Forest,Default,2023,Jawa Barat,0,58564.3,58426.2,0.0415857,0.0391291
+Random Forest,Default,2023,Jawa Tengah,0,28431.8,28614.6,0.0314573,0.0380907
+Random Forest,Default,2023,Jawa Timur,0,41886.3,42103.3,0.0330339,0.0383849
+Random Forest,Default,2023,Kalimantan Barat,0,3308.59,3213.1,0.0901989,0.0587345
+Random Forest,Default,2023,Kalimantan Selatan,0,3693.87,3497.15,0.119735,0.0601036
+Random Forest,Default,2023,Kalimantan Tengah,0,1831.08,1788.32,0.0845831,0.0592571
+Random Forest,Default,2023,Kalimantan Timur + Utara,0,5066.92,4739.24,0.131186,0.0580309
+Random Forest,Default,2023,Kep. Bangka Belitung,0,1610.81,1580.06,0.0853564,0.0646401
+Random Forest,Default,2023,Kepulauan Riau,0,999.6,997.706,0.0560456,0.0540444
+Random Forest,Default,2023,Lampung,0,5761.91,5690.36,0.0704935,0.0571999
+Random Forest,Default,2023,Maluku,1,633.56,634.106,0.0435843,0.0444834
+Random Forest,Default,2023,Maluku Utara,0,1018.52,706.954,0.514933,0.0515149
+Random Forest,Default,2023,Nusa Tenggara Barat,0,2572.6,2506.16,0.0904036,0.0622423
+Random Forest,Default,2023,Nusa Tenggara Timur,1,1333.25,1305.64,0.104681,0.0818043
+Random Forest,Default,2023,Papua,1,1342.39,1359.12,0.0483163,0.0613783
+Random Forest,Default,2023,Papua Barat,1,667.98,653.75,0.074856,0.051959
+Random Forest,Default,2023,Riau,0,8212.56,8174.85,0.0677255,0.0628233
+Random Forest,Default,2023,Sulawesi Barat,0,518.33,502.007,0.102337,0.0676238
+Random Forest,Default,2023,Sulawesi Selatan,0,8558.03,8328.7,0.0892735,0.0600841
+Random Forest,Default,2023,Sulawesi Tengah,0,1602.92,1506.09,0.128515,0.0603462
+Random Forest,Default,2023,Sulawesi Tenggara,0,1342.95,1287.95,0.10631,0.0610022
+Random Forest,Default,2023,Sulawesi Utara,0,2095.38,2045.37,0.0657816,0.0403428
+Random Forest,Default,2023,Sumatera Barat,0,3810.84,3788.17,0.0496938,0.043449
+Random Forest,Default,2023,Sumatera Selatan,0,6278.5,6219.12,0.0680791,0.0579776
+Random Forest,Default,2023,Sumatera Utara,0,12472.8,12871.8,0.0342485,0.0673261
+Random Forest,Grid Search,2023,Aceh,0,3458.3,3332.53,0.0964772,0.056601
+Random Forest,Grid Search,2023,Bali,0,6354.53,5640.17,0.161597,0.0310137
+Random Forest,Grid Search,2023,Bengkulu,0,1155.97,1148.26,0.0632347,0.0561392
+Random Forest,Grid Search,2023,DI Yogyakarta,0,3564.23,3532.19,0.0714301,0.0617995
+Random Forest,Grid Search,2023,DKI Jakarta + Banten,0,63963.8,62924.2,0.0437274,0.0267649
+Random Forest,Grid Search,2023,Gorontalo,0,742.22,711.818,0.101135,0.0560319
+Random Forest,Grid Search,2023,Jambi,0,2371.18,2364.35,0.0609971,0.0579406
+Random Forest,Grid Search,2023,Jawa Barat,0,58564.3,58469.9,0.0415857,0.0399072
+Random Forest,Grid Search,2023,Jawa Tengah,0,28431.8,28628.5,0.0314573,0.0385946
+Random Forest,Grid Search,2023,Jawa Timur,0,41886.3,42106.9,0.0330339,0.0384744
+Random Forest,Grid Search,2023,Kalimantan Barat,0,3308.59,3213.58,0.0901989,0.0588913
+Random Forest,Grid Search,2023,Kalimantan Selatan,0,3693.87,3498.51,0.119735,0.0605154
+Random Forest,Grid Search,2023,Kalimantan Tengah,0,1831.08,1787.02,0.0845831,0.0584845
+Random Forest,Grid Search,2023,Kalimantan Timur + Utara,0,5066.92,4744.19,0.131186,0.0591361
+Random Forest,Grid Search,2023,Kep. Bangka Belitung,0,1610.81,1573.4,0.0853564,0.0601529
+Random Forest,Grid Search,2023,Kepulauan Riau,0,999.6,998.451,0.0560456,0.0548313
+Random Forest,Grid Search,2023,Lampung,0,5761.91,5687.82,0.0704935,0.0567294
+Random Forest,Grid Search,2023,Maluku,1,633.56,639.25,0.0435843,0.0529566
+Random Forest,Grid Search,2023,Maluku Utara,0,1018.52,709.338,0.514933,0.0550605
+Random Forest,Grid Search,2023,Nusa Tenggara Barat,0,2572.6,2515.46,0.0904036,0.0661859
+Random Forest,Grid Search,2023,Nusa Tenggara Timur,1,1333.25,1305.22,0.104681,0.0814556
+Random Forest,Grid Search,2023,Papua,1,1342.39,1355.77,0.0483163,0.0587673
+Random Forest,Grid Search,2023,Papua Barat,1,667.98,654.253,0.074856,0.052768
+Random Forest,Grid Search,2023,Riau,0,8212.56,8122.67,0.0677255,0.0560386
+Random Forest,Grid Search,2023,Sulawesi Barat,0,518.33,503.807,0.102337,0.0714506
+Random Forest,Grid Search,2023,Sulawesi Selatan,0,8558.03,8252.47,0.0892735,0.0503811
+Random Forest,Grid Search,2023,Sulawesi Tengah,0,1602.92,1505.9,0.128515,0.0602073
+Random Forest,Grid Search,2023,Sulawesi Tenggara,0,1342.95,1287.79,0.10631,0.0608712
+Random Forest,Grid Search,2023,Sulawesi Utara,0,2095.38,2052.45,0.0657816,0.0439461
+Random Forest,Grid Search,2023,Sumatera Barat,0,3810.84,3799.31,0.0496938,0.0465172
+Random Forest,Grid Search,2023,Sumatera Selatan,0,6278.5,6217.45,0.0680791,0.0576926
+Random Forest,Grid Search,2023,Sumatera Utara,0,12472.8,12748.7,0.0342485,0.0571204
+XGBoost,Default,2023,Aceh,0,3458.3,3290.36,0.0964772,0.0432317
+XGBoost,Default,2023,Bali,0,6354.53,5646.73,0.161597,0.0322134
+XGBoost,Default,2023,Bengkulu,0,1155.97,1131.18,0.0632347,0.0404346
+XGBoost,Default,2023,DI Yogyakarta,0,3564.23,3515.96,0.0714301,0.0569193
+XGBoost,Default,2023,DKI Jakarta + Banten,0,63963.8,62297.5,0.0437274,0.016539
+XGBoost,Default,2023,Gorontalo,0,742.22,706.902,0.101135,0.048738
+XGBoost,Default,2023,Jambi,0,2371.18,2350.98,0.0609971,0.051958
+XGBoost,Default,2023,Jawa Barat,0,58564.3,58394.7,0.0415857,0.0385683
+XGBoost,Default,2023,Jawa Tengah,0,28431.8,28371.9,0.0314573,0.029285
+XGBoost,Default,2023,Jawa Timur,0,41886.3,41415.6,0.0330339,0.0214259
+XGBoost,Default,2023,Kalimantan Barat,0,3308.59,3205.77,0.0901989,0.0563181
+XGBoost,Default,2023,Kalimantan Selatan,0,3693.87,3482.2,0.119735,0.0555697
+XGBoost,Default,2023,Kalimantan Tengah,0,1831.08,1792.25,0.0845831,0.0615807
+XGBoost,Default,2023,Kalimantan Timur + Utara,0,5066.92,4583.66,0.131186,0.0232972
+XGBoost,Default,2023,Kep. Bangka Belitung,0,1610.81,1600.84,0.0853564,0.078642
+XGBoost,Default,2023,Kepulauan Riau,0,999.6,1006.33,0.0560456,0.063152
+XGBoost,Default,2023,Lampung,0,5761.91,5643.6,0.0704935,0.0485128
+XGBoost,Default,2023,Maluku,1,633.56,620.874,0.0435843,0.0226889
+XGBoost,Default,2023,Maluku Utara,0,1018.52,709.254,0.514933,0.0549354
+XGBoost,Default,2023,Nusa Tenggara Barat,0,2572.6,2474.69,0.0904036,0.0489028
+XGBoost,Default,2023,Nusa Tenggara Timur,1,1333.25,1312.13,0.104681,0.0871817
+XGBoost,Default,2023,Papua,1,1342.39,1370.58,0.0483163,0.0703343
+XGBoost,Default,2023,Papua Barat,1,667.98,649.98,0.074856,0.0458914
+XGBoost,Default,2023,Riau,0,8212.56,8547.54,0.0677255,0.111277
+XGBoost,Default,2023,Sulawesi Barat,0,518.33,504.177,0.102337,0.0722373
+XGBoost,Default,2023,Sulawesi Selatan,0,8558.03,8414.49,0.0892735,0.0710031
+XGBoost,Default,2023,Sulawesi Tengah,0,1602.92,1502.13,0.128515,0.0575556
+XGBoost,Default,2023,Sulawesi Tenggara,0,1342.95,1293.66,0.10631,0.0657027
+XGBoost,Default,2023,Sulawesi Utara,0,2095.38,2047.46,0.0657816,0.0414071
+XGBoost,Default,2023,Sumatera Barat,0,3810.84,3747.63,0.0496938,0.0322838
+XGBoost,Default,2023,Sumatera Selatan,0,6278.5,6219.26,0.0680791,0.0580016
+XGBoost,Default,2023,Sumatera Utara,0,12472.8,12835.7,0.0342485,0.0643402
+XGBoost,Grid Search,2023,Aceh,0,3458.3,3326.79,0.0964772,0.0547801
+XGBoost,Grid Search,2023,Bali,0,6354.53,5696.37,0.161597,0.0412867
+XGBoost,Grid Search,2023,Bengkulu,0,1155.97,1146.79,0.0632347,0.0547946
+XGBoost,Grid Search,2023,DI Yogyakarta,0,3564.23,3537.03,0.0714301,0.0632523
+XGBoost,Grid Search,2023,DKI Jakarta + Banten,0,63963.8,63748.8,0.0437274,0.0402204
+XGBoost,Grid Search,2023,Gorontalo,0,742.22,710.905,0.101135,0.0546766
+XGBoost,Grid Search,2023,Jambi,0,2371.18,2366.72,0.0609971,0.0590019
+XGBoost,Grid Search,2023,Jawa Barat,0,58564.3,58641.4,0.0415857,0.0429568
+XGBoost,Grid Search,2023,Jawa Tengah,0,28431.8,28709.6,0.0314573,0.0415362
+XGBoost,Grid Search,2023,Jawa Timur,0,41886.3,42229.5,0.0330339,0.0414981
+XGBoost,Grid Search,2023,Kalimantan Barat,0,3308.59,3215.24,0.0901989,0.0594393
+XGBoost,Grid Search,2023,Kalimantan Selatan,0,3693.87,3493.76,0.119735,0.059076
+XGBoost,Grid Search,2023,Kalimantan Tengah,0,1831.08,1788.82,0.0845831,0.0595506
+XGBoost,Grid Search,2023,Kalimantan Timur + Utara,0,5066.92,4721.4,0.131186,0.0540478
+XGBoost,Grid Search,2023,Kep. Bangka Belitung,0,1610.81,1574.05,0.0853564,0.0605859
+XGBoost,Grid Search,2023,Kepulauan Riau,0,999.6,999.84,0.0560456,0.056299
+XGBoost,Grid Search,2023,Lampung,0,5761.91,5676.64,0.0704935,0.0546521
+XGBoost,Grid Search,2023,Maluku,1,633.56,638.486,0.0435843,0.0516989
+XGBoost,Grid Search,2023,Maluku Utara,0,1018.52,711.905,0.514933,0.0588779
+XGBoost,Grid Search,2023,Nusa Tenggara Barat,0,2572.6,2510.37,0.0904036,0.0640289
+XGBoost,Grid Search,2023,Nusa Tenggara Timur,1,1333.25,1304.07,0.104681,0.0805049
+XGBoost,Grid Search,2023,Papua,1,1342.39,1354.08,0.0483163,0.0574428
+XGBoost,Grid Search,2023,Papua Barat,1,667.98,655.013,0.074856,0.0539905
+XGBoost,Grid Search,2023,Riau,0,8212.56,8141.98,0.0677255,0.0585494
+XGBoost,Grid Search,2023,Sulawesi Barat,0,518.33,504.022,0.102337,0.0719085
+XGBoost,Grid Search,2023,Sulawesi Selatan,0,8558.03,8281.77,0.0892735,0.0541105
+XGBoost,Grid Search,2023,Sulawesi Tengah,0,1602.92,1504.47,0.128515,0.0592002
+XGBoost,Grid Search,2023,Sulawesi Tenggara,0,1342.95,1289.25,0.10631,0.0620705
+XGBoost,Grid Search,2023,Sulawesi Utara,0,2095.38,2051.42,0.0657816,0.0434207
+XGBoost,Grid Search,2023,Sumatera Barat,0,3810.84,3791.72,0.0496938,0.0444265
+XGBoost,Grid Search,2023,Sumatera Selatan,0,6278.5,6223.41,0.0680791,0.0587073
+XGBoost,Grid Search,2023,Sumatera Utara,0,12472.8,12728.4,0.0342485,0.055436
+Naive,Default,2024,Aceh,0,3696.14,3791.95,0.0687737,0.0964772
+Naive,Default,2024,Bali,0,7301.36,7381.41,0.149001,0.161597
+Naive,Default,2024,Bengkulu,0,1230.11,1229.07,0.0641366,0.0632347
+Naive,Default,2024,DI Yogyakarta,0,3891.18,3818.82,0.0917309,0.0714301
+Naive,Default,2024,DKI Jakarta + Banten,0,66594.8,66760.7,0.0411341,0.0437274
+Naive,Default,2024,Gorontalo,0,770.93,817.284,0.0386813,0.101135
+Naive,Default,2024,Jambi,0,2522.44,2515.82,0.063791,0.0609971
+Naive,Default,2024,Jawa Barat,0,61637.5,60999.7,0.052475,0.0415857
+Naive,Default,2024,Jawa Tengah,0,30391.4,29326.1,0.0689258,0.0314573
+Naive,Default,2024,Jawa Timur,0,44311.8,43270,0.0579077,0.0330339
+Naive,Default,2024,Kalimantan Barat,0,3559.87,3607.02,0.0759478,0.0901989
+Naive,Default,2024,Kalimantan Selatan,0,3972.16,4136.15,0.0753383,0.119735
+Naive,Default,2024,Kalimantan Tengah,0,1978.76,1985.96,0.0806519,0.0845831
+Naive,Default,2024,Kalimantan Timur + Utara,0,6214.99,5731.63,0.226581,0.131186
+Naive,Default,2024,Kep. Bangka Belitung,0,1593.5,1748.3,-0.0107461,0.0853564
+Naive,Default,2024,Kepulauan Riau,0,1076.07,1055.62,0.0765006,0.0560456
+Naive,Default,2024,Lampung,0,5991.85,6168.09,0.0399069,0.0704935
+Naive,Default,2024,Maluku,1,670.1,661.173,0.0576741,0.0435843
+Naive,Default,2024,Maluku Utara,0,1356.62,1542.99,0.331952,0.514933
+Naive,Default,2024,Nusa Tenggara Barat,0,2853.13,2805.17,0.109045,0.0904036
+Naive,Default,2024,Nusa Tenggara Timur,1,1454.14,1472.82,0.0906732,0.104681
+Naive,Default,2024,Papua,1,1435.89,1407.25,0.0696519,0.0483163
+Naive,Default,2024,Papua Barat,1,720.64,717.982,0.0788347,0.074856
+Naive,Default,2024,Riau,0,8815.68,8768.76,0.0734387,0.0677255
+Naive,Default,2024,Sulawesi Barat,0,570.49,571.374,0.100631,0.102337
+Naive,Default,2024,Sulawesi Selatan,0,8732.55,9322.04,0.0203925,0.0892735
+Naive,Default,2024,Sulawesi Tengah,0,1804.62,1808.92,0.125833,0.128515
+Naive,Default,2024,Sulawesi Tenggara,0,1614.48,1485.72,0.202189,0.10631
+Naive,Default,2024,Sulawesi Utara,0,2164.19,2233.22,0.0328389,0.0657816
+Naive,Default,2024,Sumatera Barat,0,3955.88,4000.22,0.0380599,0.0496938
+Naive,Default,2024,Sumatera Selatan,0,6513.57,6705.93,0.0374405,0.0680791
+Naive,Default,2024,Sumatera Utara,0,13234.3,12900,0.0610462,0.0342485
+Ridge,Default,2024,Aceh,0,3696.14,3664.17,0.0687737,0.0595298
+Ridge,Default,2024,Bali,0,7301.36,6711.44,0.149001,0.0561662
+Ridge,Default,2024,Bengkulu,0,1230.11,1242.72,0.0641366,0.075048
+Ridge,Default,2024,DI Yogyakarta,0,3891.18,3790.09,0.0917309,0.0633679
+Ridge,Default,2024,DKI Jakarta + Banten,0,66594.8,67149.2,0.0411341,0.0498014
+Ridge,Default,2024,Gorontalo,0,770.93,789.255,0.0386813,0.0633705
+Ridge,Default,2024,Jambi,0,2522.44,2543.13,0.063791,0.0725161
+Ridge,Default,2024,Jawa Barat,0,61637.5,60969,0.052475,0.0410601
+Ridge,Default,2024,Jawa Tengah,0,30391.4,29932.2,0.0689258,0.0527747
+Ridge,Default,2024,Jawa Timur,0,44311.8,43834.7,0.0579077,0.0465156
+Ridge,Default,2024,Kalimantan Barat,0,3559.87,3534.25,0.0759478,0.0682058
+Ridge,Default,2024,Kalimantan Selatan,0,3972.16,3887.39,0.0753383,0.0523897
+Ridge,Default,2024,Kalimantan Tengah,0,1978.76,1944.17,0.0806519,0.0617616
+Ridge,Default,2024,Kalimantan Timur + Utara,0,6214.99,5337.19,0.226581,0.0533403
+Ridge,Default,2024,Kep. Bangka Belitung,0,1593.5,1697.61,-0.0107461,0.0538832
+Ridge,Default,2024,Kepulauan Riau,0,1076.07,1060.33,0.0765006,0.0607546
+Ridge,Default,2024,Lampung,0,5991.85,6104.93,0.0399069,0.0595322
+Ridge,Default,2024,Maluku,1,670.1,667.224,0.0576741,0.0531346
+Ridge,Default,2024,Maluku Utara,0,1356.62,1079.89,0.331952,0.060257
+Ridge,Default,2024,Nusa Tenggara Barat,0,2853.13,2802.34,0.109045,0.0893042
+Ridge,Default,2024,Nusa Tenggara Timur,1,1454.14,1448.63,0.0906732,0.0865431
+Ridge,Default,2024,Papua,1,1435.89,1430.19,0.0696519,0.0654057
+Ridge,Default,2024,Papua Barat,1,720.64,702.707,0.0788347,0.0519878
+Ridge,Default,2024,Riau,0,8815.68,8520,0.0734387,0.0374353
+Ridge,Default,2024,Sulawesi Barat,0,570.49,566.644,0.100631,0.0932104
+Ridge,Default,2024,Sulawesi Selatan,0,8732.55,8967.75,0.0203925,0.047876
+Ridge,Default,2024,Sulawesi Tengah,0,1804.62,1725.98,0.125833,0.0767736
+Ridge,Default,2024,Sulawesi Tenggara,0,1614.48,1458.71,0.202189,0.0861956
+Ridge,Default,2024,Sulawesi Utara,0,2164.19,2218.78,0.0328389,0.0588895
+Ridge,Default,2024,Sumatera Barat,0,3955.88,4020.34,0.0380599,0.054974
+Ridge,Default,2024,Sumatera Selatan,0,6513.57,6635.45,0.0374405,0.0568522
+Ridge,Default,2024,Sumatera Utara,0,13234.3,13111.9,0.0610462,0.0512355
+Ridge,Grid Search,2024,Aceh,0,3696.14,3674.28,0.0687737,0.0624533
+Ridge,Grid Search,2024,Bali,0,7301.36,6681.39,0.149001,0.0514376
+Ridge,Grid Search,2024,Bengkulu,0,1230.11,1237.36,0.0641366,0.070408
+Ridge,Grid Search,2024,DI Yogyakarta,0,3891.18,3785.21,0.0917309,0.0619995
+Ridge,Grid Search,2024,DKI Jakarta + Banten,0,66594.8,66302.1,0.0411341,0.0365581
+Ridge,Grid Search,2024,Gorontalo,0,770.93,789.457,0.0386813,0.0636425
+Ridge,Grid Search,2024,Jambi,0,2522.44,2530.36,0.063791,0.0671292
+Ridge,Grid Search,2024,Jawa Barat,0,61637.5,61219.7,0.052475,0.0453414
+Ridge,Grid Search,2024,Jawa Tengah,0,30391.4,30002.9,0.0689258,0.0552594
+Ridge,Grid Search,2024,Jawa Timur,0,44311.8,43894.4,0.0579077,0.0479421
+Ridge,Grid Search,2024,Kalimantan Barat,0,3559.87,3529.02,0.0759478,0.0666244
+Ridge,Grid Search,2024,Kalimantan Selatan,0,3972.16,3900.87,0.0753383,0.0560401
+Ridge,Grid Search,2024,Kalimantan Tengah,0,1978.76,1947.74,0.0806519,0.0637108
+Ridge,Grid Search,2024,Kalimantan Timur + Utara,0,6214.99,5342.55,0.226581,0.0543987
+Ridge,Grid Search,2024,Kep. Bangka Belitung,0,1593.5,1694.62,-0.0107461,0.0520325
+Ridge,Grid Search,2024,Kepulauan Riau,0,1076.07,1057.76,0.0765006,0.0581871
+Ridge,Grid Search,2024,Lampung,0,5991.85,6107.24,0.0399069,0.0599333
+Ridge,Grid Search,2024,Maluku,1,670.1,671.971,0.0576741,0.0606269
+Ridge,Grid Search,2024,Maluku Utara,0,1356.62,1077.87,0.331952,0.0582687
+Ridge,Grid Search,2024,Nusa Tenggara Barat,0,2853.13,2771.79,0.109045,0.0774291
+Ridge,Grid Search,2024,Nusa Tenggara Timur,1,1454.14,1436.54,0.0906732,0.0774705
+Ridge,Grid Search,2024,Papua,1,1435.89,1429.98,0.0696519,0.0652524
+Ridge,Grid Search,2024,Papua Barat,1,720.64,707.073,0.0788347,0.0585245
+Ridge,Grid Search,2024,Riau,0,8815.68,8580.65,0.0734387,0.0448209
+Ridge,Grid Search,2024,Sulawesi Barat,0,570.49,558.137,0.100631,0.0767979
+Ridge,Grid Search,2024,Sulawesi Selatan,0,8732.55,8988.13,0.0203925,0.0502566
+Ridge,Grid Search,2024,Sulawesi Tengah,0,1804.62,1719.43,0.125833,0.0726874
+Ridge,Grid Search,2024,Sulawesi Tenggara,0,1614.48,1443.17,0.202189,0.0746249
+Ridge,Grid Search,2024,Sulawesi Utara,0,2164.19,2215.81,0.0328389,0.0574754
+Ridge,Grid Search,2024,Sumatera Barat,0,3955.88,4030.84,0.0380599,0.0577307
+Ridge,Grid Search,2024,Sumatera Selatan,0,6513.57,6650.25,0.0374405,0.0592097
+Ridge,Grid Search,2024,Sumatera Utara,0,13234.3,13147.7,0.0610462,0.0541058
+Random Forest,Default,2024,Aceh,0,3696.14,3686.01,0.0687737,0.0658439
+Random Forest,Default,2024,Bali,0,7301.36,6798.58,0.149001,0.0698794
+Random Forest,Default,2024,Bengkulu,0,1230.11,1228.85,0.0641366,0.0630449
+Random Forest,Default,2024,DI Yogyakarta,0,3891.18,3802.02,0.0917309,0.0667167
+Random Forest,Default,2024,DKI Jakarta + Banten,0,66594.8,65979.1,0.0411341,0.0315073
+Random Forest,Default,2024,Gorontalo,0,770.93,790.51,0.0386813,0.065061
+Random Forest,Default,2024,Jambi,0,2522.44,2520.62,0.063791,0.0630214
+Random Forest,Default,2024,Jawa Barat,0,61637.5,60943.6,0.052475,0.0406265
+Random Forest,Default,2024,Jawa Tengah,0,30391.4,29532.6,0.0689258,0.0387183
+Random Forest,Default,2024,Jawa Timur,0,44311.8,43603.9,0.0579077,0.0410067
+Random Forest,Default,2024,Kalimantan Barat,0,3559.87,3523.4,0.0759478,0.0649253
+Random Forest,Default,2024,Kalimantan Selatan,0,3972.16,3957.12,0.0753383,0.0712678
+Random Forest,Default,2024,Kalimantan Tengah,0,1978.76,1951.3,0.0806519,0.0656561
+Random Forest,Default,2024,Kalimantan Timur + Utara,0,6214.99,5434.79,0.226581,0.0726024
+Random Forest,Default,2024,Kep. Bangka Belitung,0,1593.5,1709.66,-0.0107461,0.0613669
+Random Forest,Default,2024,Kepulauan Riau,0,1076.07,1062.01,0.0765006,0.0624355
+Random Forest,Default,2024,Lampung,0,5991.85,6150.09,0.0399069,0.0673694
+Random Forest,Default,2024,Maluku,1,670.1,674.681,0.0576741,0.064905
+Random Forest,Default,2024,Maluku Utara,0,1356.62,1113.21,0.331952,0.0929653
+Random Forest,Default,2024,Nusa Tenggara Barat,0,2853.13,2782.61,0.109045,0.0816317
+Random Forest,Default,2024,Nusa Tenggara Timur,1,1454.14,1440.07,0.0906732,0.0801226
+Random Forest,Default,2024,Papua,1,1435.89,1437.81,0.0696519,0.0710818
+Random Forest,Default,2024,Papua Barat,1,720.64,708.096,0.0788347,0.0600557
+Random Forest,Default,2024,Riau,0,8815.68,8574.92,0.0734387,0.0441231
+Random Forest,Default,2024,Sulawesi Barat,0,570.49,559.926,0.100631,0.0802496
+Random Forest,Default,2024,Sulawesi Selatan,0,8732.55,8909.51,0.0203925,0.0410707
+Random Forest,Default,2024,Sulawesi Tengah,0,1804.62,1710.85,0.125833,0.0673319
+Random Forest,Default,2024,Sulawesi Tenggara,0,1614.48,1434.67,0.202189,0.0682976
+Random Forest,Default,2024,Sulawesi Utara,0,2164.19,2198.83,0.0328389,0.049369
+Random Forest,Default,2024,Sumatera Barat,0,3955.88,3991.69,0.0380599,0.0474556
+Random Forest,Default,2024,Sumatera Selatan,0,6513.57,6710.53,0.0374405,0.0688116
+Random Forest,Default,2024,Sumatera Utara,0,13234.3,13367.2,0.0610462,0.0717082
+Random Forest,Grid Search,2024,Aceh,0,3696.14,3678.82,0.0687737,0.0637661
+Random Forest,Grid Search,2024,Bali,0,7301.36,6686.18,0.149001,0.0521906
+Random Forest,Grid Search,2024,Bengkulu,0,1230.11,1227.86,0.0641366,0.062194
+Random Forest,Grid Search,2024,DI Yogyakarta,0,3891.18,3789.73,0.0917309,0.0632683
+Random Forest,Grid Search,2024,DKI Jakarta + Banten,0,66594.8,65853.2,0.0411341,0.0295401
+Random Forest,Grid Search,2024,Gorontalo,0,770.93,789.337,0.0386813,0.0634815
+Random Forest,Grid Search,2024,Jambi,0,2522.44,2519.09,0.063791,0.0623762
+Random Forest,Grid Search,2024,Jawa Barat,0,61637.5,61115.9,0.052475,0.0435692
+Random Forest,Grid Search,2024,Jawa Tengah,0,30391.4,29679,0.0689258,0.0438688
+Random Forest,Grid Search,2024,Jawa Timur,0,44311.8,43703.3,0.0579077,0.0433801
+Random Forest,Grid Search,2024,Kalimantan Barat,0,3559.87,3522.72,0.0759478,0.0647209
+Random Forest,Grid Search,2024,Kalimantan Selatan,0,3972.16,3953.43,0.0753383,0.0702678
+Random Forest,Grid Search,2024,Kalimantan Tengah,0,1978.76,1950.71,0.0806519,0.0653345
+Random Forest,Grid Search,2024,Kalimantan Timur + Utara,0,6214.99,5422.85,0.226581,0.0702461
+Random Forest,Grid Search,2024,Kep. Bangka Belitung,0,1593.5,1706.36,-0.0107461,0.0593185
+Random Forest,Grid Search,2024,Kepulauan Riau,0,1076.07,1061.24,0.0765006,0.0616656
+Random Forest,Grid Search,2024,Lampung,0,5991.85,6123.83,0.0399069,0.0628128
+Random Forest,Grid Search,2024,Maluku,1,670.1,673.573,0.0576741,0.0631565
+Random Forest,Grid Search,2024,Maluku Utara,0,1356.62,1090.85,0.331952,0.0710182
+Random Forest,Grid Search,2024,Nusa Tenggara Barat,0,2853.13,2774.84,0.109045,0.0786126
+Random Forest,Grid Search,2024,Nusa Tenggara Timur,1,1454.14,1461.19,0.0906732,0.0959615
+Random Forest,Grid Search,2024,Papua,1,1435.89,1437.99,0.0696519,0.0712185
+Random Forest,Grid Search,2024,Papua Barat,1,720.64,708.826,0.0788347,0.0611481
+Random Forest,Grid Search,2024,Riau,0,8815.68,8607.49,0.0734387,0.048089
+Random Forest,Grid Search,2024,Sulawesi Barat,0,570.49,564.855,0.100631,0.0897601
+Random Forest,Grid Search,2024,Sulawesi Selatan,0,8732.55,8969.6,0.0203925,0.0480911
+Random Forest,Grid Search,2024,Sulawesi Tengah,0,1804.62,1716.35,0.125833,0.0707657
+Random Forest,Grid Search,2024,Sulawesi Tenggara,0,1614.48,1439,0.202189,0.0715252
+Random Forest,Grid Search,2024,Sulawesi Utara,0,2164.19,2203.83,0.0328389,0.0517581
+Random Forest,Grid Search,2024,Sumatera Barat,0,3955.88,4005.36,0.0380599,0.0510433
+Random Forest,Grid Search,2024,Sumatera Selatan,0,6513.57,6685.28,0.0374405,0.0647894
+Random Forest,Grid Search,2024,Sumatera Utara,0,13234.3,13234.9,0.0610462,0.0610948
+XGBoost,Default,2024,Aceh,0,3696.14,3686.66,0.0687737,0.0660313
+XGBoost,Default,2024,Bali,0,7301.36,6535.07,0.149001,0.028412
+XGBoost,Default,2024,Bengkulu,0,1230.11,1222.61,0.0641366,0.0576521
+XGBoost,Default,2024,DI Yogyakarta,0,3891.18,3819.09,0.0917309,0.0715056
+XGBoost,Default,2024,DKI Jakarta + Banten,0,66594.8,66567.1,0.0411341,0.0407005
+XGBoost,Default,2024,Gorontalo,0,770.93,788.128,0.0386813,0.0618518
+XGBoost,Default,2024,Jambi,0,2522.44,2510.99,0.063791,0.0589634
+XGBoost,Default,2024,Jawa Barat,0,61637.5,61091.8,0.052475,0.043158
+XGBoost,Default,2024,Jawa Tengah,0,30391.4,29566.5,0.0689258,0.0399126
+XGBoost,Default,2024,Jawa Timur,0,44311.8,43767.3,0.0579077,0.044907
+XGBoost,Default,2024,Kalimantan Barat,0,3559.87,3504.86,0.0759478,0.0593227
+XGBoost,Default,2024,Kalimantan Selatan,0,3972.16,3935.51,0.0753383,0.0654171
+XGBoost,Default,2024,Kalimantan Tengah,0,1978.76,1963.98,0.0806519,0.0725786
+XGBoost,Default,2024,Kalimantan Timur + Utara,0,6214.99,5390.37,0.226581,0.0638359
+XGBoost,Default,2024,Kep. Bangka Belitung,0,1593.5,1740.69,-0.0107461,0.0806299
+XGBoost,Default,2024,Kepulauan Riau,0,1076.07,1071.85,0.0765006,0.072274
+XGBoost,Default,2024,Lampung,0,5991.85,6146.83,0.0399069,0.0668036
+XGBoost,Default,2024,Maluku,1,670.1,664.648,0.0576741,0.0490682
+XGBoost,Default,2024,Maluku Utara,0,1356.62,1130.61,0.331952,0.110048
+XGBoost,Default,2024,Nusa Tenggara Barat,0,2853.13,2757.69,0.109045,0.0719481
+XGBoost,Default,2024,Nusa Tenggara Timur,1,1454.14,1443.32,0.0906732,0.0825573
+XGBoost,Default,2024,Papua,1,1435.89,1430.55,0.0696519,0.0656738
+XGBoost,Default,2024,Papua Barat,1,720.64,700.908,0.0788347,0.0492956
+XGBoost,Default,2024,Riau,0,8815.68,8678.58,0.0734387,0.0567449
+XGBoost,Default,2024,Sulawesi Barat,0,570.49,560.149,0.100631,0.0806811
+XGBoost,Default,2024,Sulawesi Selatan,0,8732.55,8947.37,0.0203925,0.0454938
+XGBoost,Default,2024,Sulawesi Tengah,0,1804.62,1675.53,0.125833,0.0453003
+XGBoost,Default,2024,Sulawesi Tenggara,0,1614.48,1441.97,0.202189,0.0737369
+XGBoost,Default,2024,Sulawesi Utara,0,2164.19,2221.27,0.0328389,0.0600784
+XGBoost,Default,2024,Sumatera Barat,0,3955.88,3971.59,0.0380599,0.0421817
+XGBoost,Default,2024,Sumatera Selatan,0,6513.57,6719.93,0.0374405,0.0703084
+XGBoost,Default,2024,Sumatera Utara,0,13234.3,13529.3,0.0610462,0.0846982
+XGBoost,Grid Search,2024,Aceh,0,3696.14,3683.82,0.0687737,0.0652098
+XGBoost,Grid Search,2024,Bali,0,7301.36,6715.72,0.149001,0.0568389
+XGBoost,Grid Search,2024,Bengkulu,0,1230.11,1229.39,0.0641366,0.0635166
+XGBoost,Grid Search,2024,DI Yogyakarta,0,3891.18,3789.18,0.0917309,0.0631128
+XGBoost,Grid Search,2024,DKI Jakarta + Banten,0,66594.8,66643,0.0411341,0.0418875
+XGBoost,Grid Search,2024,Gorontalo,0,770.93,789.741,0.0386813,0.0640262
+XGBoost,Grid Search,2024,Jambi,0,2522.44,2520.42,0.063791,0.0629398
+XGBoost,Grid Search,2024,Jawa Barat,0,61637.5,61352.5,0.052475,0.0476087
+XGBoost,Grid Search,2024,Jawa Tengah,0,30391.4,29732.3,0.0689258,0.0457427
+XGBoost,Grid Search,2024,Jawa Timur,0,44311.8,43808.3,0.0579077,0.0458861
+XGBoost,Grid Search,2024,Kalimantan Barat,0,3559.87,3523.98,0.0759478,0.0651008
+XGBoost,Grid Search,2024,Kalimantan Selatan,0,3972.16,3986.8,0.0753383,0.0793013
+XGBoost,Grid Search,2024,Kalimantan Tengah,0,1978.76,1950.55,0.0806519,0.0652451
+XGBoost,Grid Search,2024,Kalimantan Timur + Utara,0,6214.99,5440.76,0.226581,0.0737803
+XGBoost,Grid Search,2024,Kep. Bangka Belitung,0,1593.5,1717.88,-0.0107461,0.0664726
+XGBoost,Grid Search,2024,Kepulauan Riau,0,1076.07,1063.15,0.0765006,0.0635753
+XGBoost,Grid Search,2024,Lampung,0,5991.85,6137.64,0.0399069,0.0652098
+XGBoost,Grid Search,2024,Maluku,1,670.1,689.257,0.0576741,0.087911
+XGBoost,Grid Search,2024,Maluku Utara,0,1356.62,1086.91,0.331952,0.0671417
+XGBoost,Grid Search,2024,Nusa Tenggara Barat,0,2853.13,2773.79,0.109045,0.078203
+XGBoost,Grid Search,2024,Nusa Tenggara Timur,1,1454.14,1414.57,0.0906732,0.0609932
+XGBoost,Grid Search,2024,Papua,1,1435.89,1420.04,0.0696519,0.057841
+XGBoost,Grid Search,2024,Papua Barat,1,720.64,697.566,0.0788347,0.0442916
+XGBoost,Grid Search,2024,Riau,0,8815.68,8599.63,0.0734387,0.0471312
+XGBoost,Grid Search,2024,Sulawesi Barat,0,570.49,558.405,0.100631,0.0773158
+XGBoost,Grid Search,2024,Sulawesi Selatan,0,8732.55,8959.08,0.0203925,0.0468621
+XGBoost,Grid Search,2024,Sulawesi Tengah,0,1804.62,1727.02,0.125833,0.07742
+XGBoost,Grid Search,2024,Sulawesi Tenggara,0,1614.48,1431.39,0.202189,0.0658568
+XGBoost,Grid Search,2024,Sulawesi Utara,0,2164.19,2205.06,0.0328389,0.0523432
+XGBoost,Grid Search,2024,Sumatera Barat,0,3955.88,4007.6,0.0380599,0.0516314
+XGBoost,Grid Search,2024,Sumatera Selatan,0,6513.57,6685.79,0.0374405,0.0648704
+XGBoost,Grid Search,2024,Sumatera Utara,0,13234.3,13271.5,0.0610462,0.0640346
+Naive,Default,2025,Aceh,0,3659.28,3950.34,-0.00997257,0.0687737
+Naive,Default,2025,Bali,0,7758,8389.27,0.0625418,0.149001
+Naive,Default,2025,Bengkulu,0,1297.91,1309.01,0.055117,0.0641366
+Naive,Default,2025,DI Yogyakarta,0,4022.32,4248.12,0.0337019,0.0917309
+Naive,Default,2025,DKI Jakarta + Banten,0,67429.8,69334.2,0.0125379,0.0411341
+Naive,Default,2025,Gorontalo,0,838.31,800.751,0.0874009,0.0386813
+Naive,Default,2025,Jambi,0,2618.55,2683.35,0.038102,0.063791
+Naive,Default,2025,Jawa Barat,0,63503.3,64871.9,0.030271,0.052475
+Naive,Default,2025,Jawa Tengah,0,31782.1,32486.2,0.045759,0.0689258
+Naive,Default,2025,Jawa Timur,0,46263.7,46877.8,0.0440474,0.0579077
+Naive,Default,2025,Kalimantan Barat,0,3800.28,3830.23,0.0675334,0.0759478
+Naive,Default,2025,Kalimantan Selatan,0,4147.54,4271.42,0.0441523,0.0753383
+Naive,Default,2025,Kalimantan Tengah,0,2106.24,2138.35,0.0644242,0.0806519
+Naive,Default,2025,Kalimantan Timur + Utara,0,6471.99,7623.19,0.0413516,0.226581
+Naive,Default,2025,Kep. Bangka Belitung,0,1673.77,1576.38,0.0503734,-0.0107461
+Naive,Default,2025,Kepulauan Riau,0,1109.95,1158.39,0.0314849,0.0765006
+Naive,Default,2025,Lampung,0,6320.38,6230.97,0.0548295,0.0399069
+Naive,Default,2025,Maluku,1,695.12,708.747,0.0373377,0.0576741
+Naive,Default,2025,Maluku Utara,0,1464.86,1806.95,0.0797865,0.331952
+Naive,Default,2025,Nusa Tenggara Barat,0,3037.99,3164.25,0.064792,0.109045
+Naive,Default,2025,Nusa Tenggara Timur,1,1542.15,1585.99,0.0605237,0.0906732
+Naive,Default,2025,Papua,1,1500.49,1535.9,0.0449895,0.0696519
+Naive,Default,2025,Papua Barat,1,751.52,777.451,0.0428508,0.0788347
+Naive,Default,2025,Riau,0,8973.43,9463.09,0.0178943,0.0734387
+Naive,Default,2025,Sulawesi Barat,0,618.03,627.899,0.0833319,0.100631
+Naive,Default,2025,Sulawesi Selatan,0,8409.96,8910.63,-0.0369411,0.0203925
+Naive,Default,2025,Sulawesi Tengah,0,1944.41,2031.7,0.0774623,0.125833
+Naive,Default,2025,Sulawesi Tenggara,0,2525.52,1940.91,0.564293,0.202189
+Naive,Default,2025,Sulawesi Utara,0,2286.85,2235.26,0.0566771,0.0328389
+Naive,Default,2025,Sumatera Barat,0,4030.91,4106.44,0.0189667,0.0380599
+Naive,Default,2025,Sumatera Selatan,0,6939.55,6757.44,0.0653989,0.0374405
+Naive,Default,2025,Sumatera Utara,0,13832.1,14042.2,0.0451759,0.0610462
+Ridge,Default,2025,Aceh,0,3659.28,3933.73,-0.00997257,0.0642801
+Ridge,Default,2025,Bali,0,7758,7913.69,0.0625418,0.0838654
+Ridge,Default,2025,Bengkulu,0,1297.91,1324.17,0.055117,0.0764627
+Ridge,Default,2025,DI Yogyakarta,0,4022.32,4179.26,0.0337019,0.0740335
+Ridge,Default,2025,DKI Jakarta + Banten,0,67429.8,70425.4,0.0125379,0.0575209
+Ridge,Default,2025,Gorontalo,0,838.31,820.469,0.0874009,0.0642586
+Ridge,Default,2025,Jambi,0,2618.55,2713.48,0.038102,0.0757359
+Ridge,Default,2025,Jawa Barat,0,63503.3,64368.5,0.030271,0.0443086
+Ridge,Default,2025,Jawa Tengah,0,31782.1,32118.9,0.045759,0.0568412
+Ridge,Default,2025,Jawa Timur,0,46263.7,46523.9,0.0440474,0.0499206
+Ridge,Default,2025,Kalimantan Barat,0,3800.28,3822.6,0.0675334,0.0738046
+Ridge,Default,2025,Kalimantan Selatan,0,4147.54,4205.47,0.0441523,0.058736
+Ridge,Default,2025,Kalimantan Tengah,0,2106.24,2114.81,0.0644242,0.068754
+Ridge,Default,2025,Kalimantan Timur + Utara,0,6471.99,6742.91,0.0413516,0.0849436
+Ridge,Default,2025,Kep. Bangka Belitung,0,1673.77,1671.12,0.0503734,0.0487117
+Ridge,Default,2025,Kepulauan Riau,0,1109.95,1151.76,0.0314849,0.070339
+Ridge,Default,2025,Lampung,0,6320.38,6341.49,0.0548295,0.0583519
+Ridge,Default,2025,Maluku,1,695.12,706.037,0.0373377,0.0536291
+Ridge,Default,2025,Maluku Utara,0,1464.86,1506.29,0.0797865,0.110324
+Ridge,Default,2025,Nusa Tenggara Barat,0,3037.99,3140.99,0.064792,0.100894
+Ridge,Default,2025,Nusa Tenggara Timur,1,1542.15,1592.74,0.0605237,0.0953144
+Ridge,Default,2025,Papua,1,1500.49,1531.96,0.0449895,0.0669038
+Ridge,Default,2025,Papua Barat,1,751.52,761.963,0.0428508,0.057342
+Ridge,Default,2025,Riau,0,8973.43,9191.48,0.0178943,0.042629
+Ridge,Default,2025,Sulawesi Barat,0,618.03,629.75,0.0833319,0.103875
+Ridge,Default,2025,Sulawesi Selatan,0,8409.96,9135.32,-0.0369411,0.0461224
+Ridge,Default,2025,Sulawesi Tengah,0,1944.41,1967.5,0.0774623,0.0902584
+Ridge,Default,2025,Sulawesi Tenggara,0,2525.52,1805.84,0.564293,0.118528
+Ridge,Default,2025,Sulawesi Utara,0,2286.85,2295.1,0.0566771,0.0604912
+Ridge,Default,2025,Sumatera Barat,0,4030.91,4175.51,0.0189667,0.055519
+Ridge,Default,2025,Sumatera Selatan,0,6939.55,6874.32,0.0653989,0.0553849
+Ridge,Default,2025,Sumatera Utara,0,13832.1,13949.5,0.0451759,0.054046
+Ridge,Grid Search,2025,Aceh,0,3659.28,3942.42,-0.00997257,0.0666325
+Ridge,Grid Search,2025,Bali,0,7758,7827.96,0.0625418,0.0721242
+Ridge,Grid Search,2025,Bengkulu,0,1297.91,1319.43,0.055117,0.0726098
+Ridge,Grid Search,2025,DI Yogyakarta,0,4022.32,4164.16,0.0337019,0.0701542
+Ridge,Grid Search,2025,DKI Jakarta + Banten,0,67429.8,69408.3,0.0125379,0.042248
+Ridge,Grid Search,2025,Gorontalo,0,838.31,820.651,0.0874009,0.0644954
+Ridge,Grid Search,2025,Jambi,0,2618.55,2698.73,0.038102,0.0698889
+Ridge,Grid Search,2025,Jawa Barat,0,63503.3,64608.5,0.030271,0.0482016
+Ridge,Grid Search,2025,Jawa Tengah,0,31782.1,32183.2,0.045759,0.0589575
+Ridge,Grid Search,2025,Jawa Timur,0,46263.7,46583.5,0.0440474,0.051266
+Ridge,Grid Search,2025,Kalimantan Barat,0,3800.28,3815.1,0.0675334,0.0716978
+Ridge,Grid Search,2025,Kalimantan Selatan,0,4147.54,4217.82,0.0441523,0.0618451
+Ridge,Grid Search,2025,Kalimantan Tengah,0,2106.24,2118.09,0.0644242,0.0704111
+Ridge,Grid Search,2025,Kalimantan Timur + Utara,0,6471.99,6709.12,0.0413516,0.0795064
+Ridge,Grid Search,2025,Kep. Bangka Belitung,0,1673.77,1670.2,0.0503734,0.0481339
+Ridge,Grid Search,2025,Kepulauan Riau,0,1109.95,1145.75,0.0314849,0.0647542
+Ridge,Grid Search,2025,Lampung,0,6320.38,6352.21,0.0548295,0.0601416
+Ridge,Grid Search,2025,Maluku,1,695.12,711.869,0.0373377,0.0623319
+Ridge,Grid Search,2025,Maluku Utara,0,1464.86,1490.84,0.0797865,0.0989343
+Ridge,Grid Search,2025,Nusa Tenggara Barat,0,3037.99,3098.09,0.064792,0.0858553
+Ridge,Grid Search,2025,Nusa Tenggara Timur,1,1542.15,1576.61,0.0605237,0.0842227
+Ridge,Grid Search,2025,Papua,1,1500.49,1532.34,0.0449895,0.0671692
+Ridge,Grid Search,2025,Papua Barat,1,751.52,765.881,0.0428508,0.0627786
+Ridge,Grid Search,2025,Riau,0,8973.43,9258.85,0.0178943,0.0502708
+Ridge,Grid Search,2025,Sulawesi Barat,0,618.03,619.536,0.0833319,0.0859715
+Ridge,Grid Search,2025,Sulawesi Selatan,0,8409.96,9168.93,-0.0369411,0.049972
+Ridge,Grid Search,2025,Sulawesi Tengah,0,1944.41,1955.08,0.0774623,0.083374
+Ridge,Grid Search,2025,Sulawesi Tenggara,0,2525.52,1767.01,0.564293,0.0944793
+Ridge,Grid Search,2025,Sulawesi Utara,0,2286.85,2289.46,0.0566771,0.0578818
+Ridge,Grid Search,2025,Sumatera Barat,0,4030.91,4185.71,0.0189667,0.0580984
+Ridge,Grid Search,2025,Sumatera Selatan,0,6939.55,6898.36,0.0653989,0.0590754
+Ridge,Grid Search,2025,Sumatera Utara,0,13832.1,13988.7,0.0451759,0.0570063
+Random Forest,Default,2025,Aceh,0,3659.28,3941.95,-0.00997257,0.0665039
+Random Forest,Default,2025,Bali,0,7758,8026.15,0.0625418,0.0992675
+Random Forest,Default,2025,Bengkulu,0,1297.91,1308.54,0.055117,0.0637555
+Random Forest,Default,2025,DI Yogyakarta,0,4022.32,4156.44,0.0337019,0.0681699
+Random Forest,Default,2025,DKI Jakarta + Banten,0,67429.8,68934.6,0.0125379,0.0351346
+Random Forest,Default,2025,Gorontalo,0,838.31,820.378,0.0874009,0.0641412
+Random Forest,Default,2025,Jambi,0,2618.55,2683.2,0.038102,0.0637321
+Random Forest,Default,2025,Jawa Barat,0,63503.3,64212.9,0.030271,0.0417838
+Random Forest,Default,2025,Jawa Tengah,0,31782.1,31632.6,0.045759,0.0408385
+Random Forest,Default,2025,Jawa Timur,0,46263.7,46168.3,0.0440474,0.041896
+Random Forest,Default,2025,Kalimantan Barat,0,3800.28,3793.05,0.0675334,0.0655017
+Random Forest,Default,2025,Kalimantan Selatan,0,4147.54,4224.09,0.0441523,0.0634249
+Random Forest,Default,2025,Kalimantan Tengah,0,2106.24,2110.09,0.0644242,0.0663674
+Random Forest,Default,2025,Kalimantan Timur + Utara,0,6471.99,7178.37,0.0413516,0.15501
+Random Forest,Default,2025,Kep. Bangka Belitung,0,1673.77,1704.49,0.0503734,0.0696506
+Random Forest,Default,2025,Kepulauan Riau,0,1109.95,1153.71,0.0314849,0.0721476
+Random Forest,Default,2025,Lampung,0,6320.38,6376.77,0.0548295,0.0642398
+Random Forest,Default,2025,Maluku,1,695.12,705.535,0.0373377,0.05288
+Random Forest,Default,2025,Maluku Utara,0,1464.86,1510.39,0.0797865,0.113351
+Random Forest,Default,2025,Nusa Tenggara Barat,0,3037.99,3065.34,0.064792,0.0743789
+Random Forest,Default,2025,Nusa Tenggara Timur,1,1542.15,1597.67,0.0605237,0.0987036
+Random Forest,Default,2025,Papua,1,1500.49,1533.07,0.0449895,0.067681
+Random Forest,Default,2025,Papua Barat,1,751.52,765.488,0.0428508,0.0622337
+Random Forest,Default,2025,Riau,0,8973.43,9153.67,0.0178943,0.0383399
+Random Forest,Default,2025,Sulawesi Barat,0,618.03,634.368,0.0833319,0.11197
+Random Forest,Default,2025,Sulawesi Selatan,0,8409.96,9080.99,-0.0369411,0.0399016
+Random Forest,Default,2025,Sulawesi Tengah,0,1944.41,1943.47,0.0774623,0.0769399
+Random Forest,Default,2025,Sulawesi Tenggara,0,2525.52,1804.61,0.564293,0.117766
+Random Forest,Default,2025,Sulawesi Utara,0,2286.85,2267.24,0.0566771,0.047614
+Random Forest,Default,2025,Sumatera Barat,0,4030.91,4136.98,0.0189667,0.0457805
+Random Forest,Default,2025,Sumatera Selatan,0,6939.55,6931.26,0.0653989,0.0641266
+Random Forest,Default,2025,Sumatera Utara,0,13832.1,14075.1,0.0451759,0.0635336
+Random Forest,Grid Search,2025,Aceh,0,3659.28,3929.54,-0.00997257,0.0631462
+Random Forest,Grid Search,2025,Bali,0,7758,7911.12,0.0625418,0.0835136
+Random Forest,Grid Search,2025,Bengkulu,0,1297.91,1307.53,0.055117,0.0629349
+Random Forest,Grid Search,2025,DI Yogyakarta,0,4022.32,4140.4,0.0337019,0.0640476
+Random Forest,Grid Search,2025,DKI Jakarta + Banten,0,67429.8,68872.9,0.0125379,0.0342076
+Random Forest,Grid Search,2025,Gorontalo,0,838.31,818.912,0.0874009,0.0622389
+Random Forest,Grid Search,2025,Jambi,0,2618.55,2680.1,0.038102,0.0625043
+Random Forest,Grid Search,2025,Jawa Barat,0,63503.3,64280.4,0.030271,0.0428793
+Random Forest,Grid Search,2025,Jawa Tengah,0,31782.1,31696.3,0.045759,0.0429365
+Random Forest,Grid Search,2025,Jawa Timur,0,46263.7,46204,0.0440474,0.0427014
+Random Forest,Grid Search,2025,Kalimantan Barat,0,3800.28,3789.48,0.0675334,0.0645005
+Random Forest,Grid Search,2025,Kalimantan Selatan,0,4147.54,4215.23,0.0441523,0.0611932
+Random Forest,Grid Search,2025,Kalimantan Tengah,0,2106.24,2108.9,0.0644242,0.0657703
+Random Forest,Grid Search,2025,Kalimantan Timur + Utara,0,6471.99,6868.02,0.0413516,0.105073
+Random Forest,Grid Search,2025,Kep. Bangka Belitung,0,1673.77,1700.49,0.0503734,0.0671438
+Random Forest,Grid Search,2025,Kepulauan Riau,0,1109.95,1146.21,0.0314849,0.0651808
+Random Forest,Grid Search,2025,Lampung,0,6320.38,6362.11,0.0548295,0.0617941
+Random Forest,Grid Search,2025,Maluku,1,695.12,708.864,0.0373377,0.0578484
+Random Forest,Grid Search,2025,Maluku Utara,0,1464.86,1478.87,0.0797865,0.0901123
+Random Forest,Grid Search,2025,Nusa Tenggara Barat,0,3037.99,3101.54,0.064792,0.0870656
+Random Forest,Grid Search,2025,Nusa Tenggara Timur,1,1542.15,1602.83,0.0605237,0.102252
+Random Forest,Grid Search,2025,Papua,1,1500.49,1539.85,0.0449895,0.0724012
+Random Forest,Grid Search,2025,Papua Barat,1,751.52,766.293,0.0428508,0.0633507
+Random Forest,Grid Search,2025,Riau,0,8973.43,9214.5,0.0178943,0.0452399
+Random Forest,Grid Search,2025,Sulawesi Barat,0,618.03,633.905,0.0833319,0.111159
+Random Forest,Grid Search,2025,Sulawesi Selatan,0,8409.96,9119.96,-0.0369411,0.0443641
+Random Forest,Grid Search,2025,Sulawesi Tengah,0,1944.41,1943.6,0.0774623,0.0770114
+Random Forest,Grid Search,2025,Sulawesi Tenggara,0,2525.52,1787.47,0.564293,0.107149
+Random Forest,Grid Search,2025,Sulawesi Utara,0,2286.85,2275.91,0.0566771,0.0516234
+Random Forest,Grid Search,2025,Sumatera Barat,0,4030.91,4153.29,0.0189667,0.0499032
+Random Forest,Grid Search,2025,Sumatera Selatan,0,6939.55,6923.1,0.0653989,0.0628734
+Random Forest,Grid Search,2025,Sumatera Utara,0,13832.1,14017,0.0451759,0.0591458
+XGBoost,Default,2025,Aceh,0,3659.28,3940.35,-0.00997257,0.0660704
+XGBoost,Default,2025,Bali,0,7758,7806.06,0.0625418,0.0691245
+XGBoost,Default,2025,Bengkulu,0,1297.91,1308.17,0.055117,0.0634609
+XGBoost,Default,2025,DI Yogyakarta,0,4022.32,4125.62,0.0337019,0.0602488
+XGBoost,Default,2025,DKI Jakarta + Banten,0,67429.8,68935.1,0.0125379,0.0351423
+XGBoost,Default,2025,Gorontalo,0,838.31,818.832,0.0874009,0.0621354
+XGBoost,Default,2025,Jambi,0,2618.55,2663.91,0.038102,0.0560849
+XGBoost,Default,2025,Jawa Barat,0,63503.3,63992.1,0.030271,0.0382005
+XGBoost,Default,2025,Jawa Tengah,0,31782.1,31814.6,0.045759,0.0468286
+XGBoost,Default,2025,Jawa Timur,0,46263.7,45985.7,0.0440474,0.0377748
+XGBoost,Default,2025,Kalimantan Barat,0,3800.28,3796.98,0.0675334,0.0666056
+XGBoost,Default,2025,Kalimantan Selatan,0,4147.54,4206.82,0.0441523,0.0590772
+XGBoost,Default,2025,Kalimantan Tengah,0,2106.24,2131.44,0.0644242,0.0771606
+XGBoost,Default,2025,Kalimantan Timur + Utara,0,6471.99,7311.82,0.0413516,0.176482
+XGBoost,Default,2025,Kep. Bangka Belitung,0,1673.77,1699.39,0.0503734,0.066451
+XGBoost,Default,2025,Kepulauan Riau,0,1109.95,1152.46,0.0314849,0.0709864
+XGBoost,Default,2025,Lampung,0,6320.38,6341.82,0.0548295,0.0584079
+XGBoost,Default,2025,Maluku,1,695.12,690.676,0.0373377,0.030706
+XGBoost,Default,2025,Maluku Utara,0,1464.86,1582.66,0.0797865,0.166623
+XGBoost,Default,2025,Nusa Tenggara Barat,0,3037.99,3123.45,0.064792,0.0947465
+XGBoost,Default,2025,Nusa Tenggara Timur,1,1542.15,1582.48,0.0605237,0.0882584
+XGBoost,Default,2025,Papua,1,1500.49,1542.06,0.0449895,0.0739432
+XGBoost,Default,2025,Papua Barat,1,751.52,766.673,0.0428508,0.0638784
+XGBoost,Default,2025,Riau,0,8973.43,9208.97,0.0178943,0.0446126
+XGBoost,Default,2025,Sulawesi Barat,0,618.03,632.455,0.0833319,0.108617
+XGBoost,Default,2025,Sulawesi Selatan,0,8409.96,9014.62,-0.0369411,0.0323008
+XGBoost,Default,2025,Sulawesi Tengah,0,1944.41,1942.81,0.0774623,0.0765776
+XGBoost,Default,2025,Sulawesi Tenggara,0,2525.52,1874.24,0.564293,0.160892
+XGBoost,Default,2025,Sulawesi Utara,0,2286.85,2256.68,0.0566771,0.0427383
+XGBoost,Default,2025,Sumatera Barat,0,4030.91,4100.92,0.0189667,0.0366647
+XGBoost,Default,2025,Sumatera Selatan,0,6939.55,6946.97,0.0653989,0.0665373
+XGBoost,Default,2025,Sumatera Utara,0,13832.1,14346.8,0.0451759,0.0840643
+XGBoost,Grid Search,2025,Aceh,0,3659.28,3928.31,-0.00997257,0.062813
+XGBoost,Grid Search,2025,Bali,0,7758,7885.37,0.0625418,0.0799871
+XGBoost,Grid Search,2025,Bengkulu,0,1297.91,1306.11,0.055117,0.0617826
+XGBoost,Grid Search,2025,DI Yogyakarta,0,4022.32,4136.99,0.0337019,0.0631722
+XGBoost,Grid Search,2025,DKI Jakarta + Banten,0,67429.8,69595.1,0.0125379,0.0450529
+XGBoost,Grid Search,2025,Gorontalo,0,838.31,817.775,0.0874009,0.0607649
+XGBoost,Grid Search,2025,Jambi,0,2618.55,2677.71,0.038102,0.0615562
+XGBoost,Grid Search,2025,Jawa Barat,0,63503.3,64417.5,0.030271,0.0451021
+XGBoost,Grid Search,2025,Jawa Tengah,0,31782.1,31798.6,0.045759,0.0463032
+XGBoost,Grid Search,2025,Jawa Timur,0,46263.7,46286.8,0.0440474,0.0445689
+XGBoost,Grid Search,2025,Kalimantan Barat,0,3800.28,3793.19,0.0675334,0.0655405
+XGBoost,Grid Search,2025,Kalimantan Selatan,0,4147.54,4220.92,0.0441523,0.0626258
+XGBoost,Grid Search,2025,Kalimantan Tengah,0,2106.24,2110.19,0.0644242,0.0664205
+XGBoost,Grid Search,2025,Kalimantan Timur + Utara,0,6471.99,6830.78,0.0413516,0.0990813
+XGBoost,Grid Search,2025,Kep. Bangka Belitung,0,1673.77,1692.34,0.0503734,0.0620255
+XGBoost,Grid Search,2025,Kepulauan Riau,0,1109.95,1143.99,0.0314849,0.0631203
+XGBoost,Grid Search,2025,Lampung,0,6320.38,6355.94,0.0548295,0.0607649
+XGBoost,Grid Search,2025,Maluku,1,695.12,707.962,0.0373377,0.0565027
+XGBoost,Grid Search,2025,Maluku Utara,0,1464.86,1482.41,0.0797865,0.0927243
+XGBoost,Grid Search,2025,Nusa Tenggara Barat,0,3037.99,3086.9,0.064792,0.0819363
+XGBoost,Grid Search,2025,Nusa Tenggara Timur,1,1542.15,1572.81,0.0605237,0.0816098
+XGBoost,Grid Search,2025,Papua,1,1500.49,1525.68,0.0449895,0.0625322
+XGBoost,Grid Search,2025,Papua Barat,1,751.52,764.488,0.0428508,0.0608454
+XGBoost,Grid Search,2025,Riau,0,8973.43,9247.25,0.0178943,0.0489547
+XGBoost,Grid Search,2025,Sulawesi Barat,0,618.03,630.634,0.0833319,0.105425
+XGBoost,Grid Search,2025,Sulawesi Selatan,0,8409.96,9131.77,-0.0369411,0.0457167
+XGBoost,Grid Search,2025,Sulawesi Tengah,0,1944.41,1944.92,0.0774623,0.0777461
+XGBoost,Grid Search,2025,Sulawesi Tenggara,0,2525.52,1770.07,0.564293,0.0963724
+XGBoost,Grid Search,2025,Sulawesi Utara,0,2286.85,2269.89,0.0566771,0.0488409
+XGBoost,Grid Search,2025,Sumatera Barat,0,4030.91,4146.96,0.0189667,0.0483037
+XGBoost,Grid Search,2025,Sumatera Selatan,0,6939.55,6914.12,0.0653989,0.0614954
+XGBoost,Grid Search,2025,Sumatera Utara,0,13832.1,14055.3,0.0451759,0.0620367

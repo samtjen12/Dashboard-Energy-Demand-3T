@@ -1,0 +1,8 @@
+uji,p_value,alpha,signifikan
+Ridge: default vs Grid Search,0.363,0.0167,False
+Random Forest: default vs Grid Search,0.0208,0.0167,False
+XGBoost: default vs Grid Search,0.0001,0.0167,True
+Antar 3 model teroptimasi (Friedman),0.031,0.05,True
+Ridge vs Random Forest (teroptimasi),0.5717,0.0167,False
+Ridge vs XGBoost (teroptimasi),0.0555,0.0167,False
+Random Forest vs XGBoost (teroptimasi),0.1312,0.0167,False

@@ -1,0 +1,16 @@
+model,tahun_uji,alpha,max_depth,max_features,min_samples_leaf,n_estimators,learning_rate,reg_lambda,subsample
+Ridge,2021,100.0,,,,,,,
+Random Forest,2021,,3.0,0.5,5.0,500.0,,,
+XGBoost,2021,,2.0,,,200.0,0.01,5.0,0.8
+Ridge,2022,100.0,,,,,,,
+Random Forest,2022,,3.0,0.5,5.0,500.0,,,
+XGBoost,2022,,2.0,,,200.0,0.01,5.0,0.8
+Ridge,2023,100.0,,,,,,,
+Random Forest,2023,,3.0,0.5,5.0,200.0,,,
+XGBoost,2023,,2.0,,,200.0,0.01,5.0,0.8
+Ridge,2024,100.0,,,,,,,
+Random Forest,2024,,3.0,0.5,5.0,500.0,,,
+XGBoost,2024,,3.0,,,200.0,0.01,5.0,1.0
+Ridge,2025,100.0,,,,,,,
+Random Forest,2025,,3.0,0.5,5.0,500.0,,,
+XGBoost,2025,,2.0,,,200.0,0.01,5.0,0.8

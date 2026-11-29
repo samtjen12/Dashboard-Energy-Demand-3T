@@ -1,0 +1,16 @@
+konfigurasi,model,MAPE_%,p_value
++ PDRB tahun lalu,Ridge,3.09,
++ PDRB tahun lalu,Random Forest,3.04,
++ PDRB tahun lalu,XGBoost,3.01,
++ PDRB tahun sama,Ridge,3.12,
++ PDRB tahun sama,Random Forest,3.06,
++ PDRB tahun sama,XGBoost,2.97,
++ cuaca tahun lalu,Ridge,3.06,0.8221
++ cuaca tahun lalu,Random Forest,2.99,0.142
++ cuaca tahun lalu,XGBoost,3.0,0.6117
++ perubahan cuaca tahun berjalan,Ridge,2.9,0.0149
++ perubahan cuaca tahun berjalan,Random Forest,2.96,0.0026
++ perubahan cuaca tahun berjalan,XGBoost,2.9,0.016
+8 fitur (utama),Ridge,3.09,
+8 fitur (utama),Random Forest,3.09,
+8 fitur (utama),XGBoost,3.03,
